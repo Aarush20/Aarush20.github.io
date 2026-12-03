@@ -245,11 +245,11 @@ footer{padding-block:24px;color:var(--mute);font-size:14px;text-align:center}
 
 <script>
 {
-const CONTACT={email:"",linkedin:"",github:"https://github.com/Aarush20"};
+const CONTACT={email:"ankushkhanra2000@gmail.com",linkedin:"https://www.linkedin.com/in/ankush-khanra-a78306222/",github:"https://github.com/Aarush20"};
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const L=[["Email me",CONTACT.email&&"mailto:"+CONTACT.email],["LinkedIn",CONTACT.linkedin],["GitHub",CONTACT.github]].filter(l=>l[1]);
 document.getElementById("heroBtns").insertAdjacentHTML("beforeend",L.map(([n,h])=>'<a class="btn" href="'+esc(h)+'">'+n+'</a>').join(""));
-document.getElementById("contactBtns").innerHTML=L.map(([n,h],i)=>'<a class="btn'+(i?"":" solid")+'" href="'+esc(h)+'">'+n+'</a>').join("");
+document.getElementById("contactBtns").innerHTML=L.map(([n,h],i)=>'<a class="btn'+(i?"":" solid")+'" href="'+esc(h)+'">'+n+'</a>').join("")+(CONTACT.email?'<p style="width:100%;margin:4px 0 0">'+esc(CONTACT.email)+'</p>':'');
 const G=[10.1,10.3,11.0,10.9,10.9,10.9,10.4,9.84,10.0,10.1,10.3,10.2,10.1,11.2,11.4,11.5,11.8,11.5,10.7,10.7,10.4,10.5,10.4,10.8,11.0,11.6,11.6,12.1,11.7,12.0,11.5,11.2,10.9,11.4,11.1,11.5,11.8,12.2,12.8,12.6,12.4,12.7,12.1,11.4,11.5,11.6,11.5,11.8];
 const s=document.getElementById("spark");
 const draw=()=>{const W=s.clientWidth,H=s.clientHeight,mn=9.6,mx=13,x=i=>i/(G.length-1)*W,y=v=>H-(v-mn)/(mx-mn)*H;
