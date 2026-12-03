@@ -112,7 +112,7 @@ footer{padding-block:24px;color:var(--mute);font-size:14px;text-align:center}
       <div>
         <p class="hello">Hi, I’m Ankush.</p>
         <h1>I turn messy data into decisions people can act on.</h1>
-        <p class="lead">I’m an analyst with an MBA in Business Analytics from IIBS Bangalore and a B.Tech in Computer Science. I work in SQL, Python and Power BI, and I’ve done my favourite work in lending and credit risk, from modelling 660,000+ real mortgage applications to building default-risk models in a JPMorgan Chase simulation.</p>
+        <p class="lead">I’m an analyst with an MBA in Business Analytics from IIBS Bangalore and a B.Tech in Computer Science. I work in SQL, Python and Power BI. My favourite work so far is in lending and credit risk, from modelling 660,000+ real mortgage applications to building default-risk models in a JPMorgan Chase simulation, and I enjoy product questions too, like whether a new landing page is worth launching.</p>
         <div class="pill"><i></i>Available to join immediately</div>
         <p class="roles">Open to Business, Data and Product Analyst roles · any sector · any city</p>
         <div class="btns" id="heroBtns"><a class="btn solid" href="#work">See my projects</a></div>
@@ -122,8 +122,8 @@ footer{padding-block:24px;color:var(--mute);font-size:14px;text-align:center}
         <ul>
           <li><b>663K</b><span>mortgage applications analysed for my MBA thesis</span></li>
           <li><b>85.5%</b><span>accuracy predicting loan approvals</span></li>
-          <li><b>10,000</b><span>borrowers scored for default risk</span></li>
-          <li><b>5</b><span>projects across lending, commodities, retail and tech</span></li>
+          <li><b>290K</b><span>users in an A/B test I designed and analysed</span></li>
+          <li><b>5</b><span>projects across lending, commodities, marketing and product</span></li>
         </ul>
       </aside>
     </div>
@@ -158,17 +158,35 @@ footer{padding-block:24px;color:var(--mute);font-size:14px;text-align:center}
       </article>
 
       <article class="card">
+        <span class="tag">Product analytics · A/B test</span>
+        <h3>New vs old landing page</h3>
+        <p class="q">Should an e-commerce company launch its new landing page?</p>
+        <div class="viz">
+          <h4>Conversion rate, 290,584 users</h4>
+          <div class="bar"><span>Old page</span><span><i style="width:96.3%"></i></span><em>12.04%</em></div>
+          <div class="bar"><span>New page</span><span><i class="w" style="width:95%"></i></span><em>11.88%</em></div>
+        </div>
+        <p>I set the success metric, power and minimum lift before looking at results, cleaned mismatched and duplicate rows, checked the 50/50 split, then ran a two-proportion z-test with confidence intervals.</p>
+        <p class="found">Don’t launch. The new page converted slightly worse (p = 0.19), and the confidence interval rules out the 3% lift needed to pay for it.</p>
+        <div class="tools"><span>Python</span><span>pandas</span><span>SciPy</span><span>statsmodels</span><span>Matplotlib</span></div>
+        <a class="more" href="https://github.com/Aarush20/A-B_Testing_project">View the code on GitHub →</a>
+      </article>
+
+      <article class="card">
         <span class="tag">JPMorgan Chase virtual experience</span>
         <h3>Credit risk: probability of default</h3>
-        <p class="q">How likely is a borrower to default, and what does it cost?</p>
+        <p class="q">How likely is a borrower to default, and how much could the bank lose?</p>
         <div class="viz">
-          <h4>10,000 borrowers in the loan book</h4>
-          <div class="stack" role="img" aria-label="81.5% repaid, 18.5% defaulted"><i style="width:81.5%"></i><i style="width:18.5%"></i></div>
-          <div class="legend"><span><b>81.5%</b> repaid</span><span><b>18.5%</b> defaulted</span></div>
+          <h4>Default rate by FICO rating band</h4>
+          <div class="bar"><span>Band 1 (408–520)</span><span><i class="w" style="width:100%"></i></span><em>66.1%</em></div>
+          <div class="bar"><span>Band 2 (521–580)</span><span><i class="w" style="width:57.6%"></i></span><em>38.1%</em></div>
+          <div class="bar"><span>Band 3 (581–640)</span><span><i class="w" style="width:30.9%"></i></span><em>20.4%</em></div>
+          <div class="bar"><span>Band 4 (641–696)</span><span><i class="w" style="width:15.9%"></i></span><em>10.5%</em></div>
+          <div class="bar"><span>Band 5 (697–850)</span><span><i class="w" style="width:7%"></i></span><em>4.6%</em></div>
         </div>
-        <p>I compared four models, turned the best one into an expected-loss calculation, and grouped FICO scores into rating bands.</p>
-        <p class="found">A reusable expected-loss function for any loan, plus five FICO bands a credit team could use as a grading scale.</p>
-        <div class="tools"><span>Python</span><span>pandas</span><span>scikit-learn</span></div>
+        <p>On 10,000 borrowers (18.5% defaulted), I compared four models, turned the best into an expected-loss calculation, and used dynamic programming to cut FICO scores into five rating bands.</p>
+        <p class="found">About $1.42M expected loss across the test set, and a rating scale where default risk falls from 66% to under 5%.</p>
+        <div class="tools"><span>Python</span><span>pandas</span><span>SciPy</span><span>scikit-learn</span></div>
         <a class="more" href="https://github.com/Aarush20/Credit_Risk_analysis_Project">View the code on GitHub →</a>
       </article>
 
@@ -177,34 +195,30 @@ footer{padding-block:24px;color:var(--mute);font-size:14px;text-align:center}
         <h3>Natural gas pricing and storage contract</h3>
         <p class="q">What is gas worth on any date, and is a storage deal profitable?</p>
         <div class="viz">
-          <h4>Monthly gas price, Oct 2020 to Sep 2024</h4>
+          <h4>Monthly gas price, Oct 2020 to Sep 2024 ($/MMBtu)</h4>
           <div class="spark"><svg id="spark" role="img" aria-label="Gas price rising from 10.1 to 11.8 with winter peaks"></svg></div>
           <div class="legend"><span><b>10.1</b> Oct 2020</span><span>winter peaks each year</span><span><b>11.8</b> Sep 2024</span></div>
         </div>
-        <p>I modelled the price as a trend plus seasonality, extended it a year ahead, and built a pricer for storage contracts.</p>
-        <p class="found">The sample contract came out at about $19,900 profit after storage and transport costs.</p>
-        <div class="tools"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>SciPy</span></div>
+        <p>I modelled the price as a trend (about +$0.47 a year) plus a monthly seasonal swing, extended it a year ahead, and built a pricer for storage contracts.</p>
+        <p class="found">Buy in summer, sell in winter: a sample contract is worth about $19,900 after storage and transport costs.</p>
+        <div class="tools"><span>Python</span><span>pandas</span><span>SciPy</span><span>scikit-learn</span></div>
         <a class="more" href="https://github.com/Aarush20/Oil_Commodity_Pricing_Project">View the code on GitHub →</a>
       </article>
 
       <article class="card">
         <span class="tag">Case study · Marketing</span>
-        <h3>ShopEasy marketing analytics</h3>
-        <p class="q">Which products turn engagement into sales, and what are customers saying?</p>
-        <div class="viz"><h4>How I built it</h4><div class="flow"><span>SQL Server</span><b>→</b><span>Python sentiment scoring</span><b>→</b><span>Power BI dashboard</span></div></div>
-        <p>I shaped the data in SQL Server, scored customer reviews for sentiment with VADER, and brought it all into Power BI.</p>
-        <p class="found">One dashboard that shows conversion, engagement and review sentiment for each product side by side.</p>
-        <div class="tools"><span>SQL Server</span><span>Python</span><span>NLTK</span><span>Power BI</span></div>
+        <h3>Shop Easy marketing analytics</h3>
+        <p class="q">Where do visitors drop off, and what do customers complain about?</p>
+        <div class="viz">
+          <h4>Key numbers</h4>
+          <div class="bar"><span>Overall conversion</span><span><i style="width:9.6%"></i></span><em>9.6%</em></div>
+          <div class="bar"><span>Monthly views kept</span><span><i style="width:58.4%"></i></span><em>58%</em></div>
+          <div class="bar"><span>Negative or mixed reviews</span><span><i class="w" style="width:31%"></i></span><em>31%</em></div>
+        </div>
+        <p>I cleaned five tables in SQL Server, scored 1,363 reviews for sentiment with NLTK VADER in Python, and built a four-page Power BI report on the funnel, engagement and sentiment.</p>
+        <p class="found">Most visitors were lost between click and purchase, monthly views fell from 1.25M to 0.73M, and complaints centred on products breaking early.</p>
+        <div class="tools"><span>SQL Server</span><span>Python</span><span>NLTK</span><span>Power BI</span><span>Excel</span></div>
         <a class="more" href="https://github.com/Aarush20/Marketing_analysis_Project">View the code on GitHub →</a>
-      </article>
-
-      <article class="card">
-        <span class="tag">Machine learning</span>
-        <h3>Screen-time risk classifier</h3>
-        <p class="q">Can usage patterns flag someone at risk of problematic screen time?</p>
-        <div class="viz"><h4>How I built it</h4><div class="flow"><span>691K rows</span><b>→</b><span>Cleaning and EDA</span><b>→</b><span>LightGBM and XGBoost</span></div></div>
-        <p>I handled missing values and skew, explored correlations with heatmaps, and trained gradient-boosted classifiers on the binary at-risk label.</p>
-        <div class="tools"><span>Python</span><span>pandas</span><span>seaborn</span><span>LightGBM</span><span>XGBoost</span></div>
       </article>
 
     </div>
@@ -217,8 +231,8 @@ footer{padding-block:24px;color:var(--mute);font-size:14px;text-align:center}
       <h2>What I work with</h2>
       <div class="skills">
         <div><h3>Everyday tools</h3><div class="chips core"><span>SQL</span><span>Python</span><span>Power BI</span></div></div>
-        <div><h3>Libraries</h3><div class="chips"><span>pandas</span><span>NumPy</span><span>SciPy</span><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>seaborn</span><span>matplotlib</span><span>NLTK</span></div></div>
-        <div><h3>Methods</h3><div class="chips"><span>Data cleaning</span><span>EDA</span><span>Hypothesis testing</span><span>Classification</span><span>Forecasting</span><span>Credit risk</span><span>Dashboard design</span></div></div>
+        <div><h3>Libraries</h3><div class="chips"><span>pandas</span><span>NumPy</span><span>SciPy</span><span>scikit-learn</span><span>statsmodels</span><span>seaborn</span><span>Matplotlib</span><span>NLTK</span></div></div>
+        <div><h3>Methods</h3><div class="chips"><span>Data cleaning</span><span>EDA</span><span>Hypothesis testing</span><span>A/B testing</span><span>Classification</span><span>Forecasting</span><span>Credit risk</span><span>Dashboard design</span></div></div>
       </div>
     </div>
     <div>
