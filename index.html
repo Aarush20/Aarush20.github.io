@@ -4,404 +4,156 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ankush · Analyst</title>
-<meta name="description" content="Ankush: business, data and product analyst. SQL, Python, Power BI. Credit risk and lending analytics.">
+<meta name="description" content="Ankush is a business and data analyst (SQL, Python, Power BI) with an MBA in Business Analytics, available to join immediately.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE  personal page with a banker's precision: an engraved object, then calm working sections
-   IDEA   the portfolio printed as a security note: guilloche rosettes, braided borders, serial numbers, a signed promise
-   PICTURE a large generated rosette on the hero note that engraves itself on load; each project carries its own seal
-   COLOUR mint security paper, intaglio green, violet second ink, vermilion serials and stamp; night = the same note under UV
-   TYPE   Bodoni Moda for engraved display and figures, Inter Tight text, IBM Plex Mono for serials and the console
-   LAYOUT hero note full width (rosette left, promise right); phone turns the note portrait. Then notes grid, vault console, clearing slip, ledger, green footer */
-:root{color-scheme:light dark;
---paper:light-dark(#e9efe7,#06110d);--note:light-dark(#f6f9f2,#0c1b15);--ink:light-dark(#0f241c,#e2ede6);--mute:light-dark(#4b5e55,#9db4a8);
---green:light-dark(#17573f,#74d3a6);--violet:light-dark(#5b3f8f,#bea7ee);--blue:light-dark(#1d5c86,#86c4ee);--ochre:light-dark(#8d620d,#e8bf62);--rose:light-dark(#9c2f63,#f08cbc);
---red:light-dark(#c2361c,#ff7b5d);--line:light-dark(#c9d6cb,#1e3a2e);--vault:#0a1d16}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#1c1d21,#e9eaee);--mute:light-dark(#5d616b,#a3a8b3);--line:light-dark(#e6e7eb,#272a31);--accent:light-dark(#24459a,#9db4f5);--soft:light-dark(#f5f6f9,#191c21)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:700;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.4vw,52px)}
-h3{font-size:25px}
-a{color:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
 p{margin:0}
-.band{padding-block:clamp(36px,6vw,88px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.mono{font-family:"IBM Plex Mono",monospace}
-.lede{color:var(--mute);max-width:60ch;margin-top:14px}
-.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px 48px;align-items:end;margin-bottom:36px}
-/* top bar */
-.top{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding:16px max(5vw,16px)}
-.mark{font:700 22px "Bodoni Moda",serif;text-decoration:none}
-.top nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-weight:500}
-.top nav a{text-decoration:none;padding:8px 0;border-bottom:1.5px solid transparent}
-.top nav a:hover,.top nav a:focus-visible{border-color:var(--green);outline:none}
-.live{display:inline-flex;gap:8px;align-items:center;font-size:15px;color:var(--mute)}
-.live i{width:9px;height:9px;border-radius:50%;background:#1fae6b;box-shadow:0 0 0 4px #1fae6b30}
-/* hero note */
-.hero{padding:8px max(5vw,16px) clamp(36px,5vw,72px)}
-.note{position:relative;max-width:1240px;margin:0 auto;background:var(--note);border:1.5px solid var(--green);border-radius:6px;padding:10px;box-shadow:0 1px 0 var(--line),0 24px 48px -32px color-mix(in srgb,var(--green) 60%,transparent)}
-.note-in{position:relative;border:1px solid color-mix(in srgb,var(--green) 55%,transparent);border-radius:3px}
-.braid{display:block;width:100%;height:30px}
-.micro{font:500 10px/1 "IBM Plex Mono",monospace;letter-spacing:.18em;color:color-mix(in srgb,var(--green) 70%,transparent);white-space:nowrap;overflow:hidden;padding:4px 14px;user-select:none}
-.face{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr);gap:clamp(16px,3vw,48px);align-items:center;padding:clamp(16px,3vw,40px)}
-.rose{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
-.rose svg{position:absolute;inset:0;width:100%;height:100%}
-svg path{vector-effect:non-scaling-stroke}.rose svg path{fill:none;vector-effect:none}
-.draw path{stroke-dasharray:1.02;stroke-dashoffset:1.02;animation:eng 2.6s cubic-bezier(.4,.1,.2,1) forwards}
-@keyframes eng{to{stroke-dashoffset:0}}
-.mono-a{position:absolute;inset:0;display:grid;place-items:center;font:700 clamp(56px,9vw,120px)/1 "Bodoni Moda",serif;color:var(--green)}
-.mono-a span{background:var(--note);border-radius:50%;width:38%;aspect-ratio:1;display:grid;place-items:center;border:1.5px solid var(--green)}
-.corner{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-.denom{font:700 clamp(30px,4vw,46px)/1 "Bodoni Moda",serif;color:var(--violet)}
-.serial{font:500 clamp(15px,1.6vw,19px) "IBM Plex Mono",monospace;color:var(--red);letter-spacing:.08em;white-space:nowrap}
-.role{margin-top:clamp(18px,3vw,34px);font-weight:600;color:var(--green)}
-.face h1{font-size:clamp(64px,11vw,148px);letter-spacing:-.03em;margin-top:2px}
-.promise{font:500 clamp(21px,2.3vw,28px)/1.3 "Bodoni Moda",serif;margin-top:14px;max-width:24ch}
-.fine{color:var(--mute);margin-top:12px;max-width:46ch}
-.sig{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-top:22px}
-.sig b{font:400 clamp(48px,5vw,64px)/.8 "Mrs Saint Delafield",cursive;color:var(--ink);border-bottom:1px solid var(--ink);padding:0 18px 4px 4px}
-.sig small{font-size:14px;color:var(--mute);line-height:1.4}
-.foot-note{display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap;margin-top:26px;padding-top:14px;border-top:1px dashed var(--line)}
-.foot-note span{font-weight:600}
-.ctas{display:flex;flex-wrap:wrap;gap:10px;max-width:1240px;margin:22px auto 0}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--green);font:600 16px "Inter Tight",sans-serif;text-decoration:none;color:var(--green);background:transparent;cursor:pointer}
-.btn.fill{background:var(--green);color:var(--note)}
-.btn:hover{background:color-mix(in srgb,var(--green) 12%,transparent)}.btn.fill:hover{background:color-mix(in srgb,var(--green) 85%,#000)}
-:focus-visible{outline:2px solid var(--red);outline-offset:2px}
-/* project notes */
-.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.pn{--c:var(--green);position:relative;background:var(--note);border:1.5px solid var(--c);border-radius:6px;padding:8px}
-.pn-in{border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:3px;padding:clamp(18px,2.4vw,28px);height:100%;display:flex;flex-direction:column;gap:12px}
-.pn.wide{grid-column:1/-1}
-.pn.wide .pn-in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:16px 44px}
-.pn-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:start}
-.seal{width:84px;height:84px}
-.seal path{fill:none}
-.pn.wide .seal{width:min(100%,260px);height:auto;aspect-ratio:1;margin-top:18px}
-.num{font:500 14px "IBM Plex Mono",monospace;color:var(--red);letter-spacing:.06em}
-.dom{font-size:15px;color:var(--mute)}
-.fig{font:700 clamp(40px,5vw,60px)/1 "Bodoni Moda",serif;color:var(--c);margin-top:8px;white-space:nowrap}
-.figl{font-size:15px;color:var(--mute)}
-.q{font:italic 500 19px/1.35 "Bodoni Moda",serif}
-.win{font-weight:600;padding:10px 14px;border-left:3px solid var(--c);background:color-mix(in srgb,var(--c) 8%,transparent)}
-.stk{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
-.stk span{font-size:14px;padding:3px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 40%,transparent)}
-.acts{display:flex;flex-wrap:wrap;gap:8px}
-.chip{display:inline-flex;align-items:center;min-height:42px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:transparent;color:inherit;font:500 14px "IBM Plex Mono",monospace;text-decoration:none;cursor:pointer}
-.chip:hover{border-color:var(--c,var(--green));color:var(--c,var(--green))}
-/* vault */
-.vault{background:var(--vault);color:#dcebe2}
-.vault .lede{color:#9db4a8}
-.vault h2{color:#fff}
-.con{border:1.5px solid #2c5a47;border-radius:8px;overflow:hidden;background:#0d261d}
-.con-top{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid #214536}
-.con-top b{font:500 16px "IBM Plex Mono",monospace;color:#74d3a6}
-.tbls{display:flex;flex-wrap:wrap;gap:6px}
-.vault .chip{border-color:#2c5a47;color:#dcebe2}
-.vault .chip:hover{border-color:#74d3a6;color:#74d3a6}
-form.ed{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:14px 16px;border-bottom:1px solid #214536}
-form.ed span{font:500 16px "IBM Plex Mono",monospace;color:#ff7b5d}
-#q{font:16px "IBM Plex Mono",monospace;width:100%;border:1px solid #2c5a47;background:#07170f;color:#e9f5ee;border-radius:6px;padding:11px 12px}
-.run{font:600 16px "Inter Tight",sans-serif;background:#74d3a6;color:#06110d;border:0;border-radius:6px;padding:0 22px;min-height:46px;cursor:pointer}
-.presets{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;border-bottom:1px solid #214536}
-.presets .chip{flex:none;white-space:nowrap}
-.res{max-height:440px;overflow:auto}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{text-align:left;padding:10px 14px;border-bottom:1px solid #1b3b2e;vertical-align:top}
-th{position:sticky;top:0;background:#0d261d;font:500 13px "IBM Plex Mono",monospace;color:#9db4a8;white-space:nowrap}
-td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-td.long{min-width:280px;max-width:480px}
-tbody tr{animation:in .35s ease both}
-@keyframes in{from{opacity:0;transform:translateY(4px)}}
-.cfoot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;padding:10px 16px;font:13px "IBM Plex Mono",monospace;color:#9db4a8}
-.err{padding:18px 16px;color:#ff9a80;font:14px "IBM Plex Mono",monospace;overflow-wrap:anywhere}
-/* clearing */
-.clear{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
-.clear label{display:block;font-weight:600;margin-bottom:8px}
-.clear textarea{width:100%;min-height:300px;font:16px/1.55 "Inter Tight",sans-serif;border:1.5px solid var(--line);border-radius:6px;padding:16px;background:var(--note);color:var(--ink);resize:vertical}
-.clear textarea:focus{outline:2px solid var(--green)}
-.slip{position:relative;background:var(--note);border:1.5px solid var(--violet);border-radius:6px;padding:8px}
-.slip-in{border:1px dashed color-mix(in srgb,var(--violet) 55%,transparent);border-radius:3px;padding:22px;min-height:300px}
-.slip-h{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:6px}
-.stamp{float:right;margin:0 0 12px 16px;width:150px;height:150px;border:3px double var(--red);border-radius:50%;display:grid;place-content:center;text-align:center;color:var(--red);transform:rotate(-12deg);font-family:"IBM Plex Mono",monospace;font-weight:500;line-height:1.1}
-.stamp b{font:700 46px/1 "Bodoni Moda",serif;display:block}
-.slip ul{list-style:none;padding:0;margin:6px 0 16px}
-.slip li{padding:8px 0;border-bottom:1px dotted var(--line);display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap}
-.slip li small{color:var(--mute);font-size:14px}
-.ok{color:var(--green);font-weight:600;margin-top:8px}.no{color:var(--red);font-weight:600}
-/* ledger */
-.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
-.row{display:grid;grid-template-columns:9em minmax(0,1fr) 3.4em;gap:14px;align-items:center;padding:9px 0;border-bottom:1px dotted var(--line)}
-.row b{font-weight:500}
-.row i{display:block;height:10px;border-radius:5px;background:var(--green)}
-.row i.lib{background:var(--violet)}.row i.m{background:var(--blue)}
-.row em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;color:var(--mute);white-space:nowrap;font-family:"IBM Plex Mono",monospace;font-size:14px}
-.key{display:flex;flex-wrap:wrap;gap:16px;font-size:15px;color:var(--mute);margin-top:14px}
-.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px;background:var(--k)}
-.edu{display:grid;gap:18px;margin-top:22px}
-.edu div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;padding-bottom:16px;border-bottom:1px dotted var(--line)}
-.edu small{font:500 15px "IBM Plex Mono",monospace;color:var(--red);white-space:nowrap;padding-top:4px}
-.edu b{font:700 21px "Bodoni Moda",serif;display:block}
-.how{margin-top:34px;display:grid;gap:14px}
-.how p b{color:var(--green)}
-/* footer */
-.end{background:#0f3d2d;color:#e8f3ec;position:relative;overflow:hidden}
-.end .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:28px;align-items:center}
-.end h2{color:#fff;font-size:clamp(36px,5vw,64px)}
-.end p{color:#bcd6c8;margin-top:14px;max-width:48ch}
-.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.links a{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:#e8f3ec;color:#0f3d2d;text-decoration:none;font-weight:600}
-.links a:hover{background:#fff}
-.end .seal-big{width:100%;max-width:320px;aspect-ratio:1;justify-self:center}
-.end .seal-big path{fill:none}
-.end small{display:block;margin-top:40px;color:#8fb5a2;font-size:14px}
-@media(max-width:900px){.face{grid-template-columns:minmax(0,1fr)}.rose{max-width:340px}.pn.wide .pn-in{grid-template-columns:minmax(0,1fr)}.pn.wide .seal{display:none}}
-@media(max-width:760px){.head,.clear,.two,.end .wrap,.notes{grid-template-columns:minmax(0,1fr)}.end .seal-big{max-width:200px}}
-@media(max-width:600px){body{font-size:16px}form.ed{grid-template-columns:minmax(0,1fr)}form.ed span{display:none}.run{width:100%}table{font-size:13px}th,td{padding:8px 10px}td.long{min-width:220px}.row{grid-template-columns:7.2em minmax(0,1fr) 2.8em}.stamp{width:120px;height:120px}.stamp b{font-size:36px}.top nav{width:100%;justify-content:space-between}}
-@media(prefers-reduced-motion:reduce){.draw path{animation:none;stroke-dashoffset:0}tbody tr{animation:none}html{scroll-behavior:auto}}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,20px)}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:22px}
+.name{font:600 20px "Source Serif 4",serif;color:var(--ink);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+nav a{color:var(--mute);text-decoration:none;padding:6px 0}
+nav a:hover{color:var(--ink)}
+section{padding-block:clamp(48px,7vw,88px);border-top:1px solid var(--line)}
+.intro{border-top:0;padding-top:clamp(32px,6vw,72px)}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,6vw,72px);align-items:start}
+.intro h1{font-size:clamp(34px,4.4vw,48px);letter-spacing:-.01em}
+.intro p{margin-top:20px;max-width:58ch}
+.avail{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:8px 16px;border-radius:999px;background:var(--soft);font-weight:600}
+.avail i{width:9px;height:9px;border-radius:50%;background:#1f9d5b;flex:none}
+.links{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:26px;font-weight:600}
+.glance{background:var(--soft);border-radius:10px;padding:24px 26px}
+.glance h2{font-size:19px;margin-bottom:6px}
+.glance ul{list-style:none;padding:0;margin:0}
+.glance li{padding:12px 0;border-bottom:1px solid var(--line)}
+.glance li:last-child{border:0;padding-bottom:0}
+.glance b{display:block;font:600 24px/1.2 "Source Serif 4",serif;color:var(--accent)}
+.glance span{color:var(--mute);font-size:16px;line-height:1.45;display:block}
+h2{font-size:clamp(28px,3.4vw,36px)}
+.sub{color:var(--mute);margin-top:10px;max-width:60ch}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:12px 48px;padding-block:32px;border-bottom:1px solid var(--line)}
+.proj:last-child{border:0;padding-bottom:0}
+.projects{margin-top:16px}
+.proj h3{font-size:22px}
+.proj .type{color:var(--mute);font-size:16px;margin-top:6px}
+.proj p+p{margin-top:12px}
+.found{border-left:3px solid var(--accent);padding-left:14px}
+.tools{color:var(--mute);font-size:16px;margin-top:14px}
+.proj a{display:inline-block;margin-top:12px;font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.cols h3{font:600 16px "Source Sans 3",sans-serif;color:var(--mute);margin-bottom:8px}
+.cols p{line-height:1.8}
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px}
+.edu b{display:block;font:600 20px "Source Serif 4",serif}
+.edu span{color:var(--mute)}
+.contact p{margin-top:14px;max-width:56ch}
+footer{padding-block:28px;color:var(--mute);font-size:15px;border-top:1px solid var(--line)}
+@media(max-width:760px){.intro .wrap,.proj,.edu{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr);gap:18px}body{font-size:17px}}
 </style>
 </head>
 <body>
-<header class="top">
-  <a class="mark" href="#">Ankush</a>
-  <nav aria-label="Sections"><a href="#notes">Projects</a><a href="#vault">Query</a><a href="#clearing">JD fit</a><a href="#ledger">Skills</a><a href="#contact">Contact</a></nav>
-  <span class="live"><i></i>Open to work</span>
-</header>
+<header><div class="wrap"><a class="name" href="#">Ankush</a><nav aria-label="Sections"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div></header>
 
-<section class="hero" aria-label="Introduction">
-  <div class="note">
-    <div class="note-in">
-      <svg class="braid" id="braidTop" aria-hidden="true"></svg>
-      <div class="micro" aria-hidden="true" id="micro"></div>
-      <div class="face">
-        <div class="rose" aria-hidden="true"><svg id="heroRose" class="draw" viewBox="-210 -210 420 420"></svg><div class="mono-a"><span>A</span></div></div>
-        <div>
-          <div class="corner"><span class="denom">MBA</span><span class="serial">AK 26 000001</span></div>
-          <p class="role">Business · Data · Product Analyst</p>
-          <h1>Ankush</h1>
-          <p class="promise">I promise to turn the bearer’s data into decisions.</p>
-          <p class="fine">SQL, Python and Power BI. Strongest in lending and credit risk: I’ve modelled 663,472 real mortgage applications and built probability-of-default models for a bank simulation.</p>
-          <div class="sig"><b>Ankush</b><small>MBA Business Analytics, IIBS Bangalore<br>B.Tech Computer Science, UEM Kolkata</small></div>
-          <div class="foot-note"><span>Payable immediately · valid in any city</span><span class="serial">AK 26 000001</span></div>
-        </div>
-      </div>
-      <svg class="braid" id="braidBot" aria-hidden="true"></svg>
-    </div>
-  </div>
-  <div class="ctas"><a class="btn fill" href="#notes">See the five projects</a><a class="btn" href="#clearing">Check my fit for your JD</a><a class="btn" href="https://github.com/Aarush20">GitHub</a></div>
-</section>
-
-<section class="band" id="notes">
-  <div class="wrap">
-    <div class="head"><h2>Five notes in circulation</h2><p class="lede">Every project starts from a business question and ends with something a manager can act on. Each one is printed with its own seal and its headline figure as the denomination.</p></div>
-    <div class="notes" id="cards"></div>
-  </div>
-</section>
-
-<section class="band vault" id="vault">
-  <div class="wrap">
-    <div class="head"><h2>Query the vault</h2><p class="lede">This page is also a small database. Pick a query or write your own SQL: every project, skill and fact above is a row.</p></div>
-    <div class="con">
-      <div class="con-top"><b>ankush.db</b><div class="tbls" id="tbls" aria-label="Tables"></div></div>
-      <form class="ed" id="ed"><span>sql&gt;</span><input id="q" autocomplete="off" spellcheck="false" aria-label="SQL query"><button class="run" type="submit">Run</button></form>
-      <div class="presets" id="presets" aria-label="Example queries"></div>
-      <div class="res" id="res" aria-live="polite"></div>
-      <div class="cfoot"><span id="stat"></span><span>SELECT · WHERE · AND · LIKE · ORDER BY · LIMIT · COUNT(*) · SHOW TABLES</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="clearing">
-  <div class="wrap">
-    <div class="head"><h2>Clear your job description</h2><p class="lede">Paste a JD. It is matched in your browser against the skills on this page, each match is backed by a project, and gaps are listed honestly. Nothing is sent anywhere.</p></div>
-    <div class="clear">
-      <div><label for="jd">Job description</label><textarea id="jd"></textarea><div class="acts" style="margin-top:10px"><button class="chip" type="button" id="clr">Clear</button><button class="chip" type="button" id="smp">Load sample JD</button></div></div>
-      <div class="slip"><div class="slip-in" id="score" aria-live="polite"></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="ledger" style="padding-top:0">
-  <div class="wrap two">
-    <div>
-      <h2>The skills ledger</h2>
-      <p class="lede">No self-rated stars. Each entry counts the projects above that actually use the skill.</p>
-      <div id="bars" style="margin-top:22px"></div>
-      <div class="key"><span style="--k:var(--green)">Core tool</span><span style="--k:var(--violet)">Library</span><span style="--k:var(--blue)">Method</span></div>
-    </div>
-    <div>
-      <h2>Education</h2>
-      <div class="edu" id="edu"></div>
-      <div class="how">
-        <h3>How I work</h3>
-        <p><b>Question before query.</b> I write down the decision the analysis must support before I open the data.</p>
-        <p><b>Clean data is half the job.</b> Nulls, skew, outliers and odd categories get checked and written up, not quietly dropped.</p>
-        <p><b>Honest about limits.</b> My thesis lists what HMDA data can’t tell you, and why demographic variables never belong in a real lending decision.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="band end" id="contact">
+<section class="intro">
   <div class="wrap">
     <div>
-      <h2>Hiring an analyst? This note clears today.</h2>
-      <p>Open to Business Analyst, Data Analyst and Product Analyst roles in any sector, any city. I can join immediately.</p>
-      <div class="links" id="links"></div>
+      <h1>Hi, I’m Ankush. I turn messy data into decisions people can act on.</h1>
+      <p>I’m an analyst with an MBA in Business Analytics from IIBS Bangalore and a B.Tech in Computer Science. Most days I work in SQL, Python and Power BI. Lending and credit risk are where I’ve done my favourite work so far: I modelled more than 660,000 real mortgage applications for my thesis and built probability-of-default models in a JPMorgan Chase simulation.</p>
+      <p>I care about the question before the query, clean data and an answer a manager can use without me in the room.</p>
+      <div class="avail"><i></i>Available to join immediately</div>
+      <p style="margin-top:12px;color:var(--mute)">Open to Business Analyst, Data Analyst and Product Analyst roles, in any sector and any city.</p>
+      <div class="links" id="links"><a href="#work">See my projects</a></div>
     </div>
-    <svg class="seal-big" id="footRose" viewBox="-210 -210 420 420" aria-hidden="true"></svg>
+    <aside class="glance" aria-label="Highlights">
+      <h2>Highlights</h2>
+      <ul>
+        <li><b>663,472</b><span>mortgage applications analysed for my MBA thesis</span></li>
+        <li><b>85.5%</b><span>accuracy predicting loan approvals with a random forest</span></li>
+        <li><b>5 projects</b><span>across lending, commodities, retail and consumer tech</span></li>
+      </ul>
+    </aside>
   </div>
-  <div class="wrap"><small>© 2026 Ankush · Printed in HTML, engraved by code</small></div>
-</footer>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="sub">Each project starts with a business question. Here’s what I asked, what I did and what I found.</p>
+    <div class="projects" id="projects"></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="cols">
+      <div><h3>Tools</h3><p>SQL (SQL Server)<br>Python<br>Power BI</p></div>
+      <div><h3>Libraries</h3><p>pandas, NumPy, SciPy<br>scikit-learn, XGBoost, LightGBM<br>seaborn, matplotlib, NLTK</p></div>
+      <div><h3>Methods</h3><p>Data cleaning and EDA<br>Hypothesis testing, classification, forecasting<br>Credit risk and dashboard design</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="edu">
+      <div><b>MBA, Business Analytics</b><span>IIBS Bangalore · 2024–2026</span></div>
+      <div><b>B.Tech, Computer Science</b><span>UEM Kolkata · 2019–2023</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let’s talk</h2>
+    <p>If you’re hiring an analyst, I’d love to hear about the role. I can start right away and I’m happy to relocate.</p>
+    <div class="links" id="contactLinks"></div>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 Ankush</div></footer>
 
 <script>
 {
 const CONTACT={email:"",linkedin:"",github:"https://github.com/Aarush20"};
 const GH="https://github.com/Aarush20/";
 const P=[
- {id:1,title:"Mortgage loan approval analytics",domain:"BFSI",type:"MBA thesis · Rocket Mortgage HMDA 2025",ink:"green",fig:"663,472",figl:"real mortgage applications modelled",
-  stack:"Python, pandas, SciPy, scikit-learn, seaborn, Power BI",
-  question:"What actually drives a lender’s approve-or-deny decision?",
-  summary:"Cleaned and modelled every 2025 application filed by Rocket Mortgage (514,253 after cleaning). Approval rates by product, purpose, income, DTI, LTV and state; t-tests and chi-square with effect sizes; logistic regression vs random forest; and a matched fair-lending check.",
-  result:"Random forest: 85.5% accuracy, AUC 0.785. Debt-to-income is the top driver (39.5% importance), and loans above 100% LTV were approved only 2.7% of the time.",
-  repo:"Mortgage-Loan-Approval-Analytics-",tags:["Python","Power BI","pandas","seaborn","scikit-learn","EDA","Hypothesis testing","Classification","Visualization","Data mining","Credit risk"]},
- {id:2,title:"Credit risk: probability of default",domain:"BFSI",type:"JPMorgan Chase virtual experience",ink:"violet",fig:"10,000",figl:"borrowers scored for default",
-  stack:"Python, pandas, scikit-learn",
-  question:"How likely is this borrower to default, and what is the expected loss?",
-  summary:"An 18.5% default book. Compared logistic regression, decision tree, random forest and gradient boosting on AUC-ROC, turned the best into an expected-loss function per loan, then cut FICO scores into rating bands with a dynamic-programming search that maximises log-likelihood.",
-  result:"A working PD-to-expected-loss function plus 5 FICO rating buckets a credit team could map to a grading scale.",
-  repo:"Credit_Risk_analysis_Project",tags:["Python","pandas","scikit-learn","EDA","Classification","Credit risk"]},
- {id:3,title:"Natural gas pricing and storage contract",domain:"Commodities",type:"JPMorgan Chase virtual experience",ink:"ochre",fig:"$19,946",figl:"value of the sample storage contract",
-  stack:"Python, pandas, scikit-learn, SciPy",
-  question:"What is gas worth on any date, and is a storage contract profitable?",
-  summary:"Monthly prices from Oct 2020 to Sep 2024 split into a linear trend and a monthly seasonal adjustment, extrapolated 12 months with buy and sell signals. Then a prototype that values a storage contract from injection and withdrawal dates, storage fees and transport costs.",
-  result:"A price lookup for any date to Sep 2025 and a contract pricer the desk can rerun with new terms.",
-  repo:"Oil_Commodity_Pricing_Project",tags:["Python","pandas","scikit-learn","Forecasting","Visualization"]},
- {id:4,title:"ShopEasy marketing analytics",domain:"Retail",type:"Case study",ink:"blue",fig:"SQL→BI",figl:"one pipeline, three tools",
-  stack:"SQL Server, Python, NLTK, Power BI",
-  question:"Which products and campaigns turn engagement into sales, and what are customers saying?",
-  summary:"Marketing data restored and shaped in SQL Server, customer reviews scored with VADER sentiment in Python and bucketed against star ratings, then brought together in one Power BI dashboard.",
-  result:"A dashboard that puts conversion, engagement and review sentiment for each product side by side.",
-  repo:"Marketing_analysis_Project",tags:["SQL","Python","Power BI","pandas","NLP","Visualization"]},
- {id:5,title:"Screen-time risk classifier",domain:"Consumer tech",type:"Machine learning project",ink:"rose",fig:"691K",figl:"rows of usage behaviour",
-  stack:"Python, pandas, seaborn, LightGBM, XGBoost",
-  question:"Can usage patterns flag a user at risk of problematic screen time?",
-  summary:"A binary addicted_label target. Null handling, skewness checks and correlation heatmaps in EDA, then gradient-boosted models (LightGBM, XGBoost) to classify at-risk users.",
-  result:"",repo:"",tags:["Python","pandas","seaborn","LightGBM","XGBoost","EDA","Classification","Visualization"]}
+ {title:"Mortgage loan approval analytics",type:"MBA thesis · Rocket Mortgage HMDA 2025",
+  did:"What drives a lender’s approve-or-deny decision? I cleaned and analysed all 663,472 mortgage applications Rocket Mortgage filed in 2025, ran t-tests and chi-square tests, compared logistic regression with a random forest, and added a matched fair-lending check.",
+  found:"The random forest reached 85.5% accuracy (AUC 0.785). Debt-to-income was the strongest driver, and loans above 100% loan-to-value were approved only 2.7% of the time.",
+  tools:"Python, pandas, SciPy, scikit-learn, seaborn, Power BI",repo:"Mortgage-Loan-Approval-Analytics-"},
+ {title:"Credit risk: probability of default",type:"JPMorgan Chase virtual experience (Forage)",
+  did:"How likely is a borrower to default, and what does that cost? On 10,000 loans with an 18.5% default rate, I compared four models, turned the best one into an expected-loss calculation, and grouped FICO scores into rating bands.",
+  found:"A reusable function that estimates expected loss for any loan, plus five FICO bands a credit team could map to its grading scale.",
+  tools:"Python, pandas, scikit-learn",repo:"Credit_Risk_analysis_Project"},
+ {title:"Natural gas pricing and storage contract",type:"JPMorgan Chase virtual experience (Forage)",
+  did:"What is gas worth on a given date, and is a storage deal profitable? I modelled four years of monthly prices as a trend plus seasonality, extended it a year ahead, and built a pricer for storage contracts.",
+  found:"Price estimates for any date up to September 2025. The sample contract came out at about $19,900 profit after storage and transport costs.",
+  tools:"Python, pandas, scikit-learn, SciPy",repo:"Oil_Commodity_Pricing_Project"},
+ {title:"ShopEasy marketing analytics",type:"Case study",
+  did:"Which products and campaigns turn engagement into sales, and what are customers saying? I shaped the data in SQL Server, scored customer reviews for sentiment in Python, and brought it together in Power BI.",
+  found:"One dashboard that shows conversion, engagement and review sentiment for each product side by side.",
+  tools:"SQL Server, Python, NLTK, Power BI",repo:"Marketing_analysis_Project"},
+ {title:"Screen-time risk classifier",type:"Machine learning project",
+  did:"Can usage patterns flag someone at risk of problematic screen time? I explored 691,000+ rows (missing values, skew, correlations) and trained LightGBM and XGBoost classifiers.",
+  found:"",tools:"Python, pandas, seaborn, LightGBM, XGBoost",repo:""}
 ];
-const SK=[["SQL","core"],["Python","core"],["Power BI","core"],["pandas","library"],["scikit-learn","library"],["seaborn","library"],["XGBoost","library"],["LightGBM","library"],["EDA","method"],["Classification","method"],["Visualization","method"],["Credit risk","method"],["Hypothesis testing","method"],["Forecasting","method"],["NLP","method"],["Data mining","method"]];
-const skills=SK.map(([s,k])=>({skill:s,kind:k,used_in:P.filter(p=>p.tags.includes(s)).length}));
-const E=[{degree:"MBA, Business Analytics",school:"IIBS Bangalore",years:"2024–26"},{degree:"B.Tech, Computer Science",school:"UEM Kolkata",years:"2019–23"}];
-const A=[{key:"name",value:"Ankush"},{key:"roles",value:"Business Analyst, Data Analyst, Product Analyst"},{key:"sectors",value:"Any; BFSI first"},{key:"location",value:"Any city"},{key:"notice_period",value:"Immediate joiner"},{key:"core_stack",value:"SQL, Python, Power BI"},{key:"github",value:"github.com/Aarush20"}];
-const T={projects:P.map(({tags,repo,ink,fig,figl,...r})=>r),skills,education:E,about:A};
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const $=id=>document.getElementById(id);
-const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-/* guilloche engraving */
-const f=n=>n.toFixed(1);
-function ring(base,amp,k,ph,n=420){let d="";for(let i=0;i<=n;i++){const t=i/n*6.2832,r=base+amp*Math.sin(k*t+ph);d+=(i?"L":"M")+f(r*Math.cos(t))+" "+f(r*Math.sin(t))}return d}
-function spiro(R,r,dd,s,n=1400){const g=(a,b)=>b?g(b,a%b):a,T=6.2832*r/g(R,r);let d="";for(let i=0;i<=n;i++){const t=i/n*T,x=(R+r)*Math.cos(t)-dd*Math.cos((R+r)/r*t),y=(R+r)*Math.sin(t)-dd*Math.sin((R+r)/r*t);d+=(i?"L":"M")+f(x*s)+" "+f(y*s)}return d}
-function rosette(svg,o){
-  const L=[];const st=(d,c,w,op)=>L.push('<path d="'+d+'" stroke="'+c+'" stroke-width="'+w+'" opacity="'+op+'" pathLength="1"/>');
-  for(let j=0;j<o.outer;j++)st(ring(176+j*1.6,7,o.k1,j*.42),o.c1,.7,.85);
-  for(let j=0;j<o.mid;j++)st(ring(112+j*3,11,o.k2,j*.33),o.c2,.6,.8);
-  for(let j=0;j<5;j++)st(spiro(o.R,o.r,o.d-j*.5,o.s-j*.35),o.c1,.6,.9);
-  for(let j=0;j<8;j++)st(ring(30+j*3.4,5,o.k3,j*.5),o.c2,.6,.8);
-  svg.innerHTML=L.join("");
-  if(o.draw&&!reduce)[...svg.children].forEach((p,i)=>p.style.animationDelay=(i*28)+"ms");
-}
-rosette($("heroRose"),{outer:14,mid:16,k1:36,k2:20,k3:12,R:7,r:2,d:5,s:9.5,c1:"var(--green)",c2:"var(--violet)",draw:true});
-rosette($("footRose"),{outer:10,mid:12,k1:30,k2:18,k3:10,R:5,r:2,d:4,s:11,c1:"#8fd6b2",c2:"#cfe9db"});
-$("micro").textContent=("ANKUSH · SQL · PYTHON · POWER BI · CREDIT RISK · MBA BUSINESS ANALYTICS · ").repeat(8);
-function braid(svg){const W=svg.clientWidth,H=svg.clientHeight;let s="";for(let j=0;j<6;j++){let d="";for(let x=0;x<=W;x+=3){const y=H/2+9*Math.sin(x/26*6.2832+j*1.047)*Math.cos(x/180+j*.3);d+=(x?"L":"M")+x+" "+f(y)}s+='<path d="'+d+'" fill="none" stroke="'+(j%2?"var(--violet)":"var(--green)")+'" stroke-width=".7" opacity=".75"/>'}svg.innerHTML=s}
-const bro=new ResizeObserver(()=>{braid($("braidTop"));braid($("braidBot"))});bro.observe($("braidTop"));
-
-/* project notes */
-const seed={green:[30,18,10,7,2,5,9.5],violet:[24,14,8,5,3,4,11],ochre:[40,22,12,8,3,6,8],blue:[28,16,9,6,1,4,12],rose:[34,20,11,7,4,5,8.5]};
-$("cards").innerHTML=P.map((p,i)=>'<article class="pn'+(i===0?" wide":"")+'" style="--c:var(--'+p.ink+')"><div class="pn-in">'+
- (i===0?'<div><div class="num">No. 0'+p.id+' · '+esc(p.domain)+'</div><div class="fig">'+esc(p.fig)+'</div><div class="figl">'+esc(p.figl)+'</div><svg class="seal" data-i="'+i+'" viewBox="-210 -210 420 420" aria-hidden="true"></svg></div><div style="display:flex;flex-direction:column;gap:12px">':
- '<div class="pn-top"><div><div class="num">No. 0'+p.id+' · '+esc(p.domain)+'</div><div class="fig">'+esc(p.fig)+'</div><div class="figl">'+esc(p.figl)+'</div></div><svg class="seal" data-i="'+i+'" viewBox="-210 -210 420 420" aria-hidden="true"></svg></div>')+
- '<h3>'+esc(p.title)+'</h3><div class="dom">'+esc(p.type)+'</div><p class="q">'+esc(p.question)+'</p><p>'+esc(p.summary)+'</p>'+(p.result?'<p class="win">'+esc(p.result)+'</p>':'')+
- '<div class="stk">'+p.stack.split(", ").map(s=>"<span>"+esc(s)+"</span>").join("")+'</div><div class="acts">'+(p.repo?'<a class="chip" href="'+GH+esc(p.repo)+'">Source on GitHub</a>':'')+'<button class="chip" type="button" data-id="'+p.id+'">Query this record</button></div>'+(i===0?'</div>':'')+'</div></article>').join("");
-document.querySelectorAll(".seal").forEach(s=>{const p=P[s.dataset.i],k=seed[p.ink];rosette(s,{outer:8,mid:8,k1:k[0],k2:k[1],k3:k[2],R:k[3],r:k[4],d:k[5],s:k[6],c1:"var(--"+p.ink+")",c2:"var(--"+p.ink+")"})});
-$("cards").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;run("SELECT * FROM projects WHERE id = "+b.dataset.id);$("vault").scrollIntoView()});
-
-/* vault: a tiny SQL engine */
-const res=$("res"),stat=$("stat"),q=$("q");
-const unq=v=>(v=v.trim(),/^(['"]).*\1$/.test(v)?v.slice(1,-1):v);
-function test(r,c){
-  const m=c.match(/^(\w+)\s*(!=|>=|<=|=|>|<|like)\s*(.+)$/i);if(!m)throw "Can't read condition: "+c;
-  const k=m[1].toLowerCase();if(!(k in r))throw "No column named "+m[1];
-  const op=m[2].toLowerCase(),raw=unq(m[3]),a=r[k];
-  if(op==="like")return new RegExp("^"+raw.replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/%/g,".*").replace(/_/g,".")+"$","i").test(String(a));
-  const num=typeof a==="number"&&!isNaN(+raw),x=num?a:String(a).toLowerCase(),y=num?+raw:raw.toLowerCase();
-  return {"=":x==y,"!=":x!=y,">":x>y,"<":x<y,">=":x>=y,"<=":x<=y}[op];
-}
-function query(s){
-  s=s.trim().replace(/;\s*$/,"");
-  if(/^show\s+tables$/i.test(s))return Object.entries(T).map(([t,r])=>({table:t,rows:r.length,columns:Object.keys(r[0]).join(", ")}));
-  const m=s.match(/^select\s+(.+?)\s+from\s+(\w+)(?:\s+where\s+(.+?))?(?:\s+order\s+by\s+(\w+)(?:\s+(asc|desc))?)?(?:\s+limit\s+(\d+))?$/i);
-  if(!m)throw "Try something like: SELECT title, domain FROM projects WHERE domain = 'BFSI'";
-  const t=T[m[2].toLowerCase()];if(!t)throw "No table named "+m[2]+". Run SHOW TABLES to see them.";
-  let rows=t.slice();
-  if(m[3]){const cs=m[3].split(/\s+and\s+/i);rows=rows.filter(r=>cs.every(c=>test(r,c)))}
-  if(m[4]){const k=m[4].toLowerCase();if(!(k in t[0]))throw "No column named "+m[4];const d=/desc/i.test(m[5]||"")?-1:1;rows.sort((a,b)=>(a[k]>b[k]?1:a[k]<b[k]?-1:0)*d)}
-  if(m[6])rows=rows.slice(0,+m[6]);
-  const sel=m[1].trim();
-  if(/^count\(\*\)$/i.test(sel))return [{"count(*)":rows.length}];
-  if(sel==="*")return rows;
-  const cols=sel.split(",").map(c=>c.trim().toLowerCase());
-  cols.forEach(c=>{if(!(c in t[0]))throw "No column named "+c+" in "+m[2]});
-  return rows.map(r=>Object.fromEntries(cols.map(c=>[c,r[c]])));
-}
-function run(s){
-  q.value=s;const t0=performance.now();
-  try{
-    const rows=query(s),ms=(performance.now()-t0).toFixed(2);
-    if(!rows.length){res.innerHTML='<div class="err">0 rows. Loosen the WHERE clause.</div>';stat.textContent="0 rows · "+ms+" ms";return}
-    const cols=Object.keys(rows[0]);
-    res.innerHTML="<table><thead><tr>"+cols.map(c=>"<th>"+esc(c)+"</th>").join("")+"</tr></thead><tbody>"+rows.map((r,i)=>'<tr style="animation-delay:'+i*40+'ms">'+cols.map(c=>{const v=r[c];return '<td class="'+(typeof v==="number"?"n":String(v).length>60?"long":"")+'">'+esc(v)+"</td>"}).join("")+"</tr>").join("")+"</tbody></table>";
-    stat.textContent=rows.length+(rows.length===1?" row":" rows")+" · "+ms+" ms";
-  }catch(e){res.innerHTML='<div class="err">'+esc(e)+"</div>";stat.textContent="error"}
-}
-const PRE=["SELECT title, domain, type FROM projects","SELECT title, result FROM projects WHERE domain = 'BFSI'","SELECT * FROM about","SELECT skill, used_in FROM skills ORDER BY used_in DESC LIMIT 5","SELECT title FROM projects WHERE stack LIKE '%Power BI%'","SELECT value FROM about WHERE key = 'notice_period'","SHOW TABLES"];
-$("presets").innerHTML=PRE.map((p,i)=>'<button class="chip" type="button" data-i="'+i+'">'+esc(p)+"</button>").join("");
-$("presets").addEventListener("click",e=>{const b=e.target.closest("button");if(b)run(PRE[b.dataset.i])});
-$("tbls").innerHTML=Object.keys(T).map(t=>'<button class="chip" type="button" data-t="'+t+'">'+t+"</button>").join("");
-$("tbls").addEventListener("click",e=>{const b=e.target.closest("button");if(b)run("SELECT * FROM "+b.dataset.t)});
-$("ed").addEventListener("submit",e=>{e.preventDefault();run(q.value)});
-
-/* ledger, education, contact */
-const mx=Math.max(...skills.map(s=>s.used_in));
-$("bars").innerHTML=skills.slice().sort((a,b)=>b.used_in-a.used_in).map(s=>'<div class="row"><b>'+esc(s.skill)+'</b><span><i class="'+(s.kind==="library"?"lib":s.kind==="method"?"m":"")+'" style="width:'+(s.used_in/mx*100)+'%"></i></span><em>'+s.used_in+" of "+P.length+"</em></div>").join("");
-$("edu").innerHTML=E.map(e=>"<div><small>"+esc(e.years)+"</small><span><b>"+esc(e.degree)+"</b>"+esc(e.school)+"</span></div>").join("");
-const LK=[["Email",CONTACT.email&&"mailto:"+CONTACT.email],["LinkedIn",CONTACT.linkedin],["GitHub",CONTACT.github]].filter(l=>l[1]);
-$("links").innerHTML=LK.map(([n,h])=>'<a href="'+esc(h)+'">'+n+"</a>").join("")+(CONTACT.email?'<p style="width:100%;margin:6px 0 0">'+esc(CONTACT.email)+"</p>":"");
-
-/* clearing slip */
-const KW={"SQL":["sql","mysql","postgres","database quer"],"Python":["python"],"Power BI":["power bi","powerbi"],"pandas":["pandas"],"scikit-learn":["scikit","sklearn"],"Hypothesis testing":["statistic","hypothesis","t-test","chi-square"],"NLP":["nlp","sentiment","text analytics"],"EDA":["exploratory","eda","data cleaning","data quality"],"Classification":["machine learning","predictive","classification","ml model","modelling","modeling"],"Visualization":["dashboard","visuali","reporting","report"],"Forecasting":["forecast"],"Credit risk":["credit risk","underwriting","default","risk analytics"],"Data mining":["data mining","pattern"],"XGBoost":["xgboost","gradient boost"],"BFSI domain":["bfsi","banking","bank","lending","loan","fintech","financial services","mortgage","insurance"]};
-const GAP={"Tableau":["tableau"],"R":[" r,"," r ","r programming"],"SAS":["sas "],"Looker":["looker"],"Snowflake":["snowflake"],"Spark":["spark"],"Airflow":["airflow"],"dbt":["dbt"],"Cloud (AWS/Azure/GCP)":["aws","azure","gcp","cloud"],"A/B testing":["a/b","ab test","experiment"],"Jira / Agile":["jira","agile","scrum"]};
-const proof=s=>s==="BFSI domain"?P.filter(p=>p.domain==="BFSI"):P.filter(p=>p.tags.includes(s));
-const SAMPLE="Business Analyst, Retail Lending (sample JD)\n\nWrite SQL queries against loan and customer data. Build Power BI dashboards to monitor credit risk and portfolio performance. Use Python for exploratory analysis and simple forecasting. Translate findings into recommendations for business stakeholders. Banking or fintech exposure preferred; Tableau or Agile experience is a plus.";
-function fit(){
-  const t=" "+$("jd").value.toLowerCase().replace(/\s+/g," ")+" ";
-  const head='<div class="slip-h"><b>Clearing slip</b><span class="serial">AK 26 000001</span></div>';
-  if(t.trim().length<20){$("score").innerHTML=head+'<p style="margin-top:14px">Paste a job description and this slip fills itself in.</p>';return}
-  const hit=Object.keys(KW).filter(k=>KW[k].some(w=>t.includes(w))),gap=Object.keys(GAP).filter(k=>GAP[k].some(w=>t.includes(w)));
-  const pct=hit.length+gap.length?Math.round(hit.length/(hit.length+gap.length)*100):0;
-  $("score").innerHTML=head+'<div class="stamp"><b>'+pct+'%</b>'+(pct>=70?"CLEARED":pct>=40?"PARTLY<br>CLEARED":"REFER")+'</div><p style="margin-top:12px">Share of the skills this JD names that are backed by a project on this page.</p>'+
-   '<div class="ok">Matched ('+hit.length+')</div><ul>'+(hit.map(h=>"<li><span>"+esc(h)+"</span><small>"+esc(proof(h).map(p=>p.title).join(", ")||"Core skill")+"</small></li>").join("")||"<li>None of my listed skills appear in this JD.</li>")+"</ul>"+
-   '<div class="no">Not shown here yet ('+gap.length+')</div><ul>'+(gap.map(g=>"<li>"+esc(g)+"</li>").join("")||"<li>No gaps found.</li>")+"</ul>";
-}
-$("jd").value=SAMPLE;$("jd").addEventListener("input",fit);
-$("clr").addEventListener("click",()=>{$("jd").value="";fit();$("jd").focus()});
-$("smp").addEventListener("click",()=>{$("jd").value=SAMPLE;fit()});
-fit();run(PRE[0]);
+document.getElementById("projects").innerHTML=P.map(p=>'<article class="proj"><div><h3>'+esc(p.title)+'</h3><div class="type">'+esc(p.type)+'</div></div><div><p>'+esc(p.did)+'</p>'+(p.found?'<p class="found">'+esc(p.found)+'</p>':'')+'<div class="tools">'+esc(p.tools)+'</div>'+(p.repo?'<a href="'+GH+esc(p.repo)+'">View the code on GitHub →</a>':'')+'</div></article>').join("");
+const L=[["Email me",CONTACT.email&&"mailto:"+CONTACT.email],["LinkedIn",CONTACT.linkedin],["GitHub",CONTACT.github]].filter(l=>l[1]).map(([n,h])=>'<a href="'+esc(h)+'">'+n+'</a>').join("");
+document.getElementById("links").insertAdjacentHTML("beforeend",L);
+document.getElementById("contactLinks").innerHTML=L+(CONTACT.email?'<span style="color:var(--mute);font-weight:400">'+esc(CONTACT.email)+'</span>':'');
 }
 </script>
 </body>
