@@ -7,153 +7,255 @@
 <meta name="description" content="Ankush is a business and data analyst (SQL, Python, Power BI) with an MBA in Business Analytics, available to join immediately.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#1c1d21,#e9eaee);--mute:light-dark(#5d616b,#a3a8b3);--line:light-dark(#e6e7eb,#272a31);--accent:light-dark(#24459a,#9db4f5);--soft:light-dark(#f5f6f9,#191c21)}
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6fb,#0f1218);--card:light-dark(#ffffff,#171b24);--ink:light-dark(#151a2d,#e8ebf3);--mute:light-dark(#5b6378,#a2a9bb);
+--line:light-dark(#e3e7f0,#262c3a);--blue:#2d4fd6;--blue-ink:light-dark(#2d4fd6,#93a9ff);--tint:light-dark(#eaeefc,#1d2436);--warm:light-dark(#e8743b,#f39a6b);--green:#1f9d5b}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.15;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,38px)}
 p{margin:0}
-a{color:var(--accent);text-underline-offset:3px}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,20px)}
-header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:22px}
-.name{font:600 20px "Source Serif 4",serif;color:var(--ink);text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:4px 22px}
-nav a{color:var(--mute);text-decoration:none;padding:6px 0}
-nav a:hover{color:var(--ink)}
-section{padding-block:clamp(48px,7vw,88px);border-top:1px solid var(--line)}
-.intro{border-top:0;padding-top:clamp(32px,6vw,72px)}
-.intro .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,6vw,72px);align-items:start}
-.intro h1{font-size:clamp(34px,4.4vw,48px);letter-spacing:-.01em}
-.intro p{margin-top:20px;max-width:58ch}
-.avail{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:8px 16px;border-radius:999px;background:var(--soft);font-weight:600}
-.avail i{width:9px;height:9px;border-radius:50%;background:#1f9d5b;flex:none}
-.links{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:26px;font-weight:600}
-.glance{background:var(--soft);border-radius:10px;padding:24px 26px}
-.glance h2{font-size:19px;margin-bottom:6px}
-.glance ul{list-style:none;padding:0;margin:0}
-.glance li{padding:12px 0;border-bottom:1px solid var(--line)}
-.glance li:last-child{border:0;padding-bottom:0}
-.glance b{display:block;font:600 24px/1.2 "Source Serif 4",serif;color:var(--accent)}
-.glance span{color:var(--mute);font-size:16px;line-height:1.45;display:block}
-h2{font-size:clamp(28px,3.4vw,36px)}
-.sub{color:var(--mute);margin-top:10px;max-width:60ch}
-.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:12px 48px;padding-block:32px;border-bottom:1px solid var(--line)}
-.proj:last-child{border:0;padding-bottom:0}
-.projects{margin-top:16px}
-.proj h3{font-size:22px}
-.proj .type{color:var(--mute);font-size:16px;margin-top:6px}
-.proj p+p{margin-top:12px}
-.found{border-left:3px solid var(--accent);padding-left:14px}
-.tools{color:var(--mute);font-size:16px;margin-top:14px}
-.proj a{display:inline-block;margin-top:12px;font-weight:600}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
-.cols h3{font:600 16px "Source Sans 3",sans-serif;color:var(--mute);margin-bottom:8px}
-.cols p{line-height:1.8}
-.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px}
-.edu b{display:block;font:600 20px "Source Serif 4",serif}
-.edu span{color:var(--mute)}
-.contact p{margin-top:14px;max-width:56ch}
-footer{padding-block:28px;color:var(--mute);font-size:15px;border-top:1px solid var(--line)}
-@media(max-width:760px){.intro .wrap,.proj,.edu{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr);gap:18px}body{font-size:17px}}
+a{color:var(--blue-ink)}
+:focus-visible{outline:2px solid var(--warm);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,20px)}
+section{padding-block:clamp(56px,8vw,96px)}
+.sub{color:var(--mute);margin-top:12px;max-width:62ch}
+/* hero */
+.hero{background:var(--blue);color:#fff;padding-top:0;padding-bottom:clamp(56px,7vw,88px)}
+.hero header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:22px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700;font-size:18px}
+.av{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font-weight:800}
+.hero nav{display:flex;flex-wrap:wrap;gap:4px 24px}
+.hero nav a{color:#d9e1ff;text-decoration:none;padding:6px 0;font-weight:500}
+.hero nav a:hover{color:#fff}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(32px,6vw,72px);align-items:center;padding-top:clamp(24px,5vw,56px)}
+.hello{font-weight:600;color:#ffd2b8;font-size:18px}
+.hero h1{font-size:clamp(36px,5vw,54px);margin-top:10px}
+.hero p.lead{margin-top:20px;color:#e3e9ff;max-width:56ch;font-size:18px}
+.pill{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:#fff;color:#151a2d;border-radius:999px;padding:9px 18px;font-weight:700}
+.pill i{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #1f9d5b33}
+.roles{margin-top:12px;color:#cdd7ff;font-size:16px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:1.5px solid #fff;color:#fff}
+.btn.solid{background:#fff;color:#2d4fd6}
+.btn:hover{background:#ffffff1f}.btn.solid:hover{background:#e9eeff}
+.hl{background:var(--card);color:var(--ink);border-radius:18px;padding:26px;box-shadow:0 20px 40px -24px #0a1a6080}
+.hl h2{font-size:16px;color:var(--mute);font-weight:600;letter-spacing:0}
+.hl ul{list-style:none;padding:0;margin:8px 0 0}
+.hl li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.hl li:last-child{border:0;padding-bottom:0}
+.hl b{font-size:26px;font-weight:800;color:var(--blue-ink);white-space:nowrap;min-width:4.4em}
+.hl span{color:var(--mute);font-size:15px;line-height:1.45}
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:36px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,2.6vw,30px);display:flex;flex-direction:column;gap:12px}
+.card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 44px;align-items:start}
+.card.wide>div{display:flex;flex-direction:column;gap:12px}
+.tag{align-self:flex-start;font-size:14px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--tint);color:var(--blue-ink)}
+.card h3{font-size:22px}
+.q{color:var(--mute);font-style:italic}
+.found{font-weight:600;padding:12px 16px;border-radius:12px;background:var(--tint)}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
+.tools span{font-size:13px;padding:3px 10px;border-radius:8px;border:1px solid var(--line);color:var(--mute)}
+.card a.more{font-weight:700;text-decoration:none}
+.card a.more:hover{text-decoration:underline}
+/* mini visuals from real project results */
+.viz{background:var(--bg);border-radius:14px;padding:18px}
+.viz h4{margin:0 0 12px;font-size:14px;font-weight:600;color:var(--mute)}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:15px;padding:5px 0}
+.bar>span:nth-child(2){height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:6px;background:var(--blue)}
+.bar i.w{background:var(--warm)}
+.bar em{font-style:normal;font-weight:700;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stack{display:flex;height:22px;border-radius:8px;overflow:hidden;margin-top:4px}
+.stack i{background:var(--blue)}.stack i+i{background:var(--warm)}
+.legend{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-top:8px}
+.legend b{color:var(--ink)}
+.spark{position:relative;height:90px}
+.spark svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;font-weight:600}
+.flow span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.flow b{color:var(--warm)}
+/* skills, education */
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,72px)}
+.skills{display:grid;gap:22px;margin-top:28px}
+.skills h3{font-size:15px;color:var(--mute);font-weight:600;letter-spacing:0;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 14px;font-weight:500;font-size:15px}
+.chips.core span{background:var(--tint);border-color:transparent;color:var(--blue-ink);font-weight:700}
+.edu{margin-top:28px;display:grid;gap:14px}
+.edu div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline}
+.edu b{font-size:18px}
+.edu small{color:var(--mute);font-size:15px;white-space:nowrap}
+.edu span{color:var(--mute);grid-column:1/-1}
+.how{margin-top:28px;display:grid;gap:12px}
+.how p{padding-left:16px;border-left:3px solid var(--warm)}
+/* contact */
+.contact{background:var(--blue);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px;align-items:center}
+.contact p{color:#dce4ff;margin-top:12px;max-width:52ch}
+.contact .btns{margin-top:0}
+footer{padding-block:24px;color:var(--mute);font-size:14px;text-align:center}
+@media(max-width:860px){.hero-grid,.card.wide,.split,.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){.grid{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:7.5em minmax(0,1fr) 3.4em;font-size:14px}body{font-size:16px}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="name" href="#">Ankush</a><nav aria-label="Sections"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div></header>
-
-<section class="intro">
+<section class="hero">
   <div class="wrap">
-    <div>
-      <h1>Hi, I’m Ankush. I turn messy data into decisions people can act on.</h1>
-      <p>I’m an analyst with an MBA in Business Analytics from IIBS Bangalore and a B.Tech in Computer Science. Most days I work in SQL, Python and Power BI. Lending and credit risk are where I’ve done my favourite work so far: I modelled more than 660,000 real mortgage applications for my thesis and built probability-of-default models in a JPMorgan Chase simulation.</p>
-      <p>I care about the question before the query, clean data and an answer a manager can use without me in the room.</p>
-      <div class="avail"><i></i>Available to join immediately</div>
-      <p style="margin-top:12px;color:var(--mute)">Open to Business Analyst, Data Analyst and Product Analyst roles, in any sector and any city.</p>
-      <div class="links" id="links"><a href="#work">See my projects</a></div>
+    <header><a class="logo" href="#"><span class="av" aria-hidden="true">A</span>Ankush</a><nav aria-label="Sections"><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+    <div class="hero-grid">
+      <div>
+        <p class="hello">Hi, I’m Ankush.</p>
+        <h1>I turn messy data into decisions people can act on.</h1>
+        <p class="lead">I’m an analyst with an MBA in Business Analytics from IIBS Bangalore and a B.Tech in Computer Science. I work in SQL, Python and Power BI, and I’ve done my favourite work in lending and credit risk, from modelling 660,000+ real mortgage applications to building default-risk models in a JPMorgan Chase simulation.</p>
+        <div class="pill"><i></i>Available to join immediately</div>
+        <p class="roles">Open to Business, Data and Product Analyst roles · any sector · any city</p>
+        <div class="btns" id="heroBtns"><a class="btn solid" href="#work">See my projects</a></div>
+      </div>
+      <aside class="hl" aria-label="Highlights">
+        <h2>A few numbers from my work</h2>
+        <ul>
+          <li><b>663K</b><span>mortgage applications analysed for my MBA thesis</span></li>
+          <li><b>85.5%</b><span>accuracy predicting loan approvals</span></li>
+          <li><b>10,000</b><span>borrowers scored for default risk</span></li>
+          <li><b>5</b><span>projects across lending, commodities, retail and tech</span></li>
+        </ul>
+      </aside>
     </div>
-    <aside class="glance" aria-label="Highlights">
-      <h2>Highlights</h2>
-      <ul>
-        <li><b>663,472</b><span>mortgage applications analysed for my MBA thesis</span></li>
-        <li><b>85.5%</b><span>accuracy predicting loan approvals with a random forest</span></li>
-        <li><b>5 projects</b><span>across lending, commodities, retail and consumer tech</span></li>
-      </ul>
-    </aside>
   </div>
 </section>
 
 <section id="work">
   <div class="wrap">
-    <h2>Selected work</h2>
-    <p class="sub">Each project starts with a business question. Here’s what I asked, what I did and what I found.</p>
-    <div class="projects" id="projects"></div>
-  </div>
-</section>
+    <h2>Projects I’m proud of</h2>
+    <p class="sub">Each one starts with a business question. Here’s what I asked, what I did and what I found.</p>
+    <div class="grid">
 
-<section id="skills">
-  <div class="wrap">
-    <h2>Skills</h2>
-    <div class="cols">
-      <div><h3>Tools</h3><p>SQL (SQL Server)<br>Python<br>Power BI</p></div>
-      <div><h3>Libraries</h3><p>pandas, NumPy, SciPy<br>scikit-learn, XGBoost, LightGBM<br>seaborn, matplotlib, NLTK</p></div>
-      <div><h3>Methods</h3><p>Data cleaning and EDA<br>Hypothesis testing, classification, forecasting<br>Credit risk and dashboard design</p></div>
+      <article class="card wide">
+        <div>
+          <span class="tag">MBA thesis · Lending</span>
+          <h3>Mortgage loan approval analytics</h3>
+          <p class="q">What actually drives a lender’s approve-or-deny decision?</p>
+          <p>I cleaned and analysed all 663,472 mortgage applications Rocket Mortgage filed in 2025 (public HMDA data), tested which factors really matter, compared two models and added a fair-lending check.</p>
+          <p class="found">Debt-to-income is the strongest driver of approval, and loans above 100% loan-to-value were approved only 2.7% of the time.</p>
+          <div class="tools"><span>Python</span><span>pandas</span><span>SciPy</span><span>scikit-learn</span><span>seaborn</span><span>Power BI</span></div>
+          <a class="more" href="https://github.com/Aarush20/Mortgage-Loan-Approval-Analytics-">View the code on GitHub →</a>
+        </div>
+        <div class="viz">
+          <h4>Model accuracy</h4>
+          <div class="bar"><span>Logistic regression</span><span><i style="width:80.2%"></i></span><em>80.2%</em></div>
+          <div class="bar"><span>Random forest</span><span><i style="width:85.5%"></i></span><em>85.5%</em></div>
+          <h4 style="margin-top:20px">What drives approval (share of importance)</h4>
+          <div class="bar"><span>Debt-to-income</span><span><i class="w" style="width:100%"></i></span><em>39.5%</em></div>
+          <div class="bar"><span>Loan-to-value</span><span><i class="w" style="width:52.4%"></i></span><em>20.7%</em></div>
+          <div class="bar"><span>Income</span><span><i class="w" style="width:28.9%"></i></span><em>11.4%</em></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="tag">JPMorgan Chase virtual experience</span>
+        <h3>Credit risk: probability of default</h3>
+        <p class="q">How likely is a borrower to default, and what does it cost?</p>
+        <div class="viz">
+          <h4>10,000 borrowers in the loan book</h4>
+          <div class="stack" role="img" aria-label="81.5% repaid, 18.5% defaulted"><i style="width:81.5%"></i><i style="width:18.5%"></i></div>
+          <div class="legend"><span><b>81.5%</b> repaid</span><span><b>18.5%</b> defaulted</span></div>
+        </div>
+        <p>I compared four models, turned the best one into an expected-loss calculation, and grouped FICO scores into rating bands.</p>
+        <p class="found">A reusable expected-loss function for any loan, plus five FICO bands a credit team could use as a grading scale.</p>
+        <div class="tools"><span>Python</span><span>pandas</span><span>scikit-learn</span></div>
+        <a class="more" href="https://github.com/Aarush20/Credit_Risk_analysis_Project">View the code on GitHub →</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">JPMorgan Chase virtual experience</span>
+        <h3>Natural gas pricing and storage contract</h3>
+        <p class="q">What is gas worth on any date, and is a storage deal profitable?</p>
+        <div class="viz">
+          <h4>Monthly gas price, Oct 2020 to Sep 2024</h4>
+          <div class="spark"><svg id="spark" role="img" aria-label="Gas price rising from 10.1 to 11.8 with winter peaks"></svg></div>
+          <div class="legend"><span><b>10.1</b> Oct 2020</span><span>winter peaks each year</span><span><b>11.8</b> Sep 2024</span></div>
+        </div>
+        <p>I modelled the price as a trend plus seasonality, extended it a year ahead, and built a pricer for storage contracts.</p>
+        <p class="found">The sample contract came out at about $19,900 profit after storage and transport costs.</p>
+        <div class="tools"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>SciPy</span></div>
+        <a class="more" href="https://github.com/Aarush20/Oil_Commodity_Pricing_Project">View the code on GitHub →</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">Case study · Marketing</span>
+        <h3>ShopEasy marketing analytics</h3>
+        <p class="q">Which products turn engagement into sales, and what are customers saying?</p>
+        <div class="viz"><h4>How I built it</h4><div class="flow"><span>SQL Server</span><b>→</b><span>Python sentiment scoring</span><b>→</b><span>Power BI dashboard</span></div></div>
+        <p>I shaped the data in SQL Server, scored customer reviews for sentiment with VADER, and brought it all into Power BI.</p>
+        <p class="found">One dashboard that shows conversion, engagement and review sentiment for each product side by side.</p>
+        <div class="tools"><span>SQL Server</span><span>Python</span><span>NLTK</span><span>Power BI</span></div>
+        <a class="more" href="https://github.com/Aarush20/Marketing_analysis_Project">View the code on GitHub →</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">Machine learning</span>
+        <h3>Screen-time risk classifier</h3>
+        <p class="q">Can usage patterns flag someone at risk of problematic screen time?</p>
+        <div class="viz"><h4>How I built it</h4><div class="flow"><span>691K rows</span><b>→</b><span>Cleaning and EDA</span><b>→</b><span>LightGBM and XGBoost</span></div></div>
+        <p>I handled missing values and skew, explored correlations with heatmaps, and trained gradient-boosted classifiers on the binary at-risk label.</p>
+        <div class="tools"><span>Python</span><span>pandas</span><span>seaborn</span><span>LightGBM</span><span>XGBoost</span></div>
+      </article>
+
     </div>
   </div>
 </section>
 
-<section id="education">
-  <div class="wrap">
-    <h2>Education</h2>
-    <div class="edu">
-      <div><b>MBA, Business Analytics</b><span>IIBS Bangalore · 2024–2026</span></div>
-      <div><b>B.Tech, Computer Science</b><span>UEM Kolkata · 2019–2023</span></div>
+<section id="skills" style="padding-top:0">
+  <div class="wrap split">
+    <div>
+      <h2>What I work with</h2>
+      <div class="skills">
+        <div><h3>Everyday tools</h3><div class="chips core"><span>SQL</span><span>Python</span><span>Power BI</span></div></div>
+        <div><h3>Libraries</h3><div class="chips"><span>pandas</span><span>NumPy</span><span>SciPy</span><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>seaborn</span><span>matplotlib</span><span>NLTK</span></div></div>
+        <div><h3>Methods</h3><div class="chips"><span>Data cleaning</span><span>EDA</span><span>Hypothesis testing</span><span>Classification</span><span>Forecasting</span><span>Credit risk</span><span>Dashboard design</span></div></div>
+      </div>
+    </div>
+    <div>
+      <h2>Education</h2>
+      <div class="edu">
+        <div><b>MBA, Business Analytics</b><small>2024–2026</small><span>IIBS Bangalore</span></div>
+        <div><b>B.Tech, Computer Science</b><small>2019–2023</small><span>UEM Kolkata</span></div>
+      </div>
+      <div class="how">
+        <p><b>Question before query.</b> I pin down the decision first, then open the data.</p>
+        <p><b>Honest about limits.</b> I say what the data can’t tell you, not just what it can.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section class="contact" id="contact">
   <div class="wrap">
-    <h2>Let’s talk</h2>
-    <p>If you’re hiring an analyst, I’d love to hear about the role. I can start right away and I’m happy to relocate.</p>
-    <div class="links" id="contactLinks"></div>
+    <div><h2>Hiring an analyst? Let’s talk.</h2><p>I can join immediately and I’m happy to relocate. I’d love to hear about the role.</p></div>
+    <div class="btns" id="contactBtns"></div>
   </div>
 </section>
-
-<footer><div class="wrap">© 2026 Ankush</div></footer>
+<footer>© 2026 Ankush</footer>
 
 <script>
 {
 const CONTACT={email:"",linkedin:"",github:"https://github.com/Aarush20"};
-const GH="https://github.com/Aarush20/";
-const P=[
- {title:"Mortgage loan approval analytics",type:"MBA thesis · Rocket Mortgage HMDA 2025",
-  did:"What drives a lender’s approve-or-deny decision? I cleaned and analysed all 663,472 mortgage applications Rocket Mortgage filed in 2025, ran t-tests and chi-square tests, compared logistic regression with a random forest, and added a matched fair-lending check.",
-  found:"The random forest reached 85.5% accuracy (AUC 0.785). Debt-to-income was the strongest driver, and loans above 100% loan-to-value were approved only 2.7% of the time.",
-  tools:"Python, pandas, SciPy, scikit-learn, seaborn, Power BI",repo:"Mortgage-Loan-Approval-Analytics-"},
- {title:"Credit risk: probability of default",type:"JPMorgan Chase virtual experience (Forage)",
-  did:"How likely is a borrower to default, and what does that cost? On 10,000 loans with an 18.5% default rate, I compared four models, turned the best one into an expected-loss calculation, and grouped FICO scores into rating bands.",
-  found:"A reusable function that estimates expected loss for any loan, plus five FICO bands a credit team could map to its grading scale.",
-  tools:"Python, pandas, scikit-learn",repo:"Credit_Risk_analysis_Project"},
- {title:"Natural gas pricing and storage contract",type:"JPMorgan Chase virtual experience (Forage)",
-  did:"What is gas worth on a given date, and is a storage deal profitable? I modelled four years of monthly prices as a trend plus seasonality, extended it a year ahead, and built a pricer for storage contracts.",
-  found:"Price estimates for any date up to September 2025. The sample contract came out at about $19,900 profit after storage and transport costs.",
-  tools:"Python, pandas, scikit-learn, SciPy",repo:"Oil_Commodity_Pricing_Project"},
- {title:"ShopEasy marketing analytics",type:"Case study",
-  did:"Which products and campaigns turn engagement into sales, and what are customers saying? I shaped the data in SQL Server, scored customer reviews for sentiment in Python, and brought it together in Power BI.",
-  found:"One dashboard that shows conversion, engagement and review sentiment for each product side by side.",
-  tools:"SQL Server, Python, NLTK, Power BI",repo:"Marketing_analysis_Project"},
- {title:"Screen-time risk classifier",type:"Machine learning project",
-  did:"Can usage patterns flag someone at risk of problematic screen time? I explored 691,000+ rows (missing values, skew, correlations) and trained LightGBM and XGBoost classifiers.",
-  found:"",tools:"Python, pandas, seaborn, LightGBM, XGBoost",repo:""}
-];
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById("projects").innerHTML=P.map(p=>'<article class="proj"><div><h3>'+esc(p.title)+'</h3><div class="type">'+esc(p.type)+'</div></div><div><p>'+esc(p.did)+'</p>'+(p.found?'<p class="found">'+esc(p.found)+'</p>':'')+'<div class="tools">'+esc(p.tools)+'</div>'+(p.repo?'<a href="'+GH+esc(p.repo)+'">View the code on GitHub →</a>':'')+'</div></article>').join("");
-const L=[["Email me",CONTACT.email&&"mailto:"+CONTACT.email],["LinkedIn",CONTACT.linkedin],["GitHub",CONTACT.github]].filter(l=>l[1]).map(([n,h])=>'<a href="'+esc(h)+'">'+n+'</a>').join("");
-document.getElementById("links").insertAdjacentHTML("beforeend",L);
-document.getElementById("contactLinks").innerHTML=L+(CONTACT.email?'<span style="color:var(--mute);font-weight:400">'+esc(CONTACT.email)+'</span>':'');
+const L=[["Email me",CONTACT.email&&"mailto:"+CONTACT.email],["LinkedIn",CONTACT.linkedin],["GitHub",CONTACT.github]].filter(l=>l[1]);
+document.getElementById("heroBtns").insertAdjacentHTML("beforeend",L.map(([n,h])=>'<a class="btn" href="'+esc(h)+'">'+n+'</a>').join(""));
+document.getElementById("contactBtns").innerHTML=L.map(([n,h],i)=>'<a class="btn'+(i?"":" solid")+'" href="'+esc(h)+'">'+n+'</a>').join("");
+const G=[10.1,10.3,11.0,10.9,10.9,10.9,10.4,9.84,10.0,10.1,10.3,10.2,10.1,11.2,11.4,11.5,11.8,11.5,10.7,10.7,10.4,10.5,10.4,10.8,11.0,11.6,11.6,12.1,11.7,12.0,11.5,11.2,10.9,11.4,11.1,11.5,11.8,12.2,12.8,12.6,12.4,12.7,12.1,11.4,11.5,11.6,11.5,11.8];
+const s=document.getElementById("spark");
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight,mn=9.6,mx=13,x=i=>i/(G.length-1)*W,y=v=>H-(v-mn)/(mx-mn)*H;
+ const pts=G.map((v,i)=>x(i).toFixed(1)+","+y(v).toFixed(1)).join(" ");
+ s.innerHTML='<polygon points="0,'+H+' '+pts+' '+W+','+H+'" fill="var(--blue)" opacity=".12"/><polyline points="'+pts+'" fill="none" stroke="var(--blue-ink)" stroke-width="2.2" stroke-linejoin="round"/><circle cx="'+x(G.length-1)+'" cy="'+y(G[G.length-1])+'" r="4" fill="var(--warm)"/>'};
+const ro=new ResizeObserver(draw);ro.observe(s);
 }
 </script>
 </body>
