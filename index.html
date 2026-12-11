@@ -3,272 +3,307 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ankush · Analyst</title>
-<meta name="description" content="Ankush is a business and data analyst (SQL, Python, Power BI) with an MBA in Business Analytics, available to join immediately.">
+<title>Ankush Khanra · Analyst</title>
+<meta name="description" content="Ankush Khanra, business, data and product analyst. SQL, Python, Power BI, BigQuery, Tableau. Available to join immediately.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#f4f6fb,#0f1218);--card:light-dark(#ffffff,#171b24);--ink:light-dark(#151a2d,#e8ebf3);--mute:light-dark(#5b6378,#a2a9bb);
---line:light-dark(#e3e7f0,#262c3a);--blue:#2d4fd6;--blue-ink:light-dark(#2d4fd6,#93a9ff);--tint:light-dark(#eaeefc,#1d2436);--warm:light-dark(#e8743b,#f39a6b);--green:#1f9d5b}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{
+  --paper:#fbfcfa;--field:#eef3ef;--line:#dbe4de;
+  --ink:#183a30;--ink-2:#4e6359;--green:#1f6b52;--green-soft:#9cc3b1;
+  --gold:#e9a31b;--gold-ink:#8a5a00;
+  --serif:"Young Serif",Georgia,serif;--sans:"Onest",system-ui,sans-serif;
+  color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:700;line-height:1.15;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h2{font-size:clamp(28px,3.4vw,38px)}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+::selection{background:#f6dfa9;color:var(--ink)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;letter-spacing:-.015em;margin:0;text-wrap:balance}
 p{margin:0}
-a{color:var(--blue-ink)}
-:focus-visible{outline:2px solid var(--warm);outline-offset:3px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,20px)}
-section{padding-block:clamp(56px,8vw,96px)}
-.sub{color:var(--mute);margin-top:12px;max-width:62ch}
+a{color:var(--green);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--gold-ink);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
+
+/* nav */
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding-block:24px}
+.me{font:400 21px var(--serif);color:var(--ink);text-decoration:none}
+.nav nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px}
+.nav nav a{color:var(--ink-2);text-decoration:none;font-weight:500}
+.nav nav a:hover{color:var(--ink)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font:600 16px var(--sans);text-decoration:none;border:1.5px solid var(--green);color:var(--green);background:transparent;transition:background .2s,color .2s}
+.btn:hover{background:var(--field)}
+.btn.solid{background:var(--green);color:#fff}
+.btn.solid:hover{background:#185a45}
+.nav .btn{min-height:40px;padding:0 18px;font-size:15px}
+
 /* hero */
-.hero{background:var(--blue);color:#fff;padding-top:0;padding-bottom:clamp(56px,7vw,88px)}
-.hero header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:22px}
-.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700;font-size:18px}
-.av{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font-weight:800}
-.hero nav{display:flex;flex-wrap:wrap;gap:4px 24px}
-.hero nav a{color:#d9e1ff;text-decoration:none;padding:6px 0;font-weight:500}
-.hero nav a:hover{color:#fff}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(32px,6vw,72px);align-items:center;padding-top:clamp(24px,5vw,56px)}
-.hello{font-weight:600;color:#ffd2b8;font-size:18px}
-.hero h1{font-size:clamp(36px,5vw,54px);margin-top:10px}
-.hero p.lead{margin-top:20px;color:#e3e9ff;max-width:56ch;font-size:18px}
-.pill{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:#fff;color:#151a2d;border-radius:999px;padding:9px 18px;font-weight:700}
-.pill i{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #1f9d5b33}
-.roles{margin-top:12px;color:#cdd7ff;font-size:16px}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:1.5px solid #fff;color:#fff}
-.btn.solid{background:#fff;color:#2d4fd6}
-.btn:hover{background:#ffffff1f}.btn.solid:hover{background:#e9eeff}
-.hl{background:var(--card);color:var(--ink);border-radius:18px;padding:26px;box-shadow:0 20px 40px -24px #0a1a6080}
-.hl h2{font-size:16px;color:var(--mute);font-weight:600;letter-spacing:0}
-.hl ul{list-style:none;padding:0;margin:8px 0 0}
-.hl li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
-.hl li:last-child{border:0;padding-bottom:0}
-.hl b{font-size:26px;font-weight:800;color:var(--blue-ink);white-space:nowrap;min-width:4.4em}
-.hl span{color:var(--mute);font-size:15px;line-height:1.45}
-/* projects */
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:36px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,2.6vw,30px);display:flex;flex-direction:column;gap:12px}
-.card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 44px;align-items:start}
-.card.wide>div{display:flex;flex-direction:column;gap:12px}
-.tag{align-self:flex-start;font-size:14px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--tint);color:var(--blue-ink)}
-.card h3{font-size:22px}
-.q{color:var(--mute);font-style:italic}
-.found{font-weight:600;padding:12px 16px;border-radius:12px;background:var(--tint)}
-.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
-.tools span{font-size:13px;padding:3px 10px;border-radius:8px;border:1px solid var(--line);color:var(--mute)}
-.card a.more{font-weight:700;text-decoration:none}
-.card a.more:hover{text-decoration:underline}
-/* mini visuals from real project results */
-.viz{background:var(--bg);border-radius:14px;padding:18px}
-.viz h4{margin:0 0 12px;font-size:14px;font-weight:600;color:var(--mute)}
-.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:15px;padding:5px 0}
-.bar>span:nth-child(2){height:12px;border-radius:6px;background:var(--line);overflow:hidden}
-.bar i{display:block;height:100%;border-radius:6px;background:var(--blue)}
-.bar i.w{background:var(--warm)}
-.bar em{font-style:normal;font-weight:700;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.stack{display:flex;height:22px;border-radius:8px;overflow:hidden;margin-top:4px}
-.stack i{background:var(--blue)}.stack i+i{background:var(--warm)}
-.legend{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-top:8px}
-.legend b{color:var(--ink)}
-.spark{position:relative;height:90px}
+.hero{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,10fr);gap:clamp(40px,6vw,88px);align-items:start;padding-block:clamp(32px,6vw,80px) clamp(56px,8vw,112px)}
+.hi{font-size:20px;color:var(--ink-2)}
+.hero h1{font-size:clamp(38px,4.3vw,58px);margin-top:14px;max-width:15ch}
+.hero .lead{margin-top:24px;max-width:46ch;color:var(--ink-2)}
+.avail{display:flex;gap:12px;align-items:flex-start;margin-top:28px;padding:16px 18px;border-radius:14px;background:var(--field);max-width:46ch}
+.avail i{flex:none;width:12px;height:12px;margin-top:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px #e9a31b33}
+.avail b{display:block;font-weight:600;color:var(--ink)}
+.avail span{color:var(--ink-2);font-size:16px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.qa h2{font-size:24px;padding-bottom:14px;border-bottom:1.5px solid var(--ink)}
+.qa ol{list-style:none;margin:0;padding:0}
+.qa li{border-bottom:1px solid var(--line);animation:rise .7s cubic-bezier(.16,1,.3,1) backwards}
+.qa li:nth-child(2){animation-delay:.07s}.qa li:nth-child(3){animation-delay:.14s}.qa li:nth-child(4){animation-delay:.21s}.qa li:nth-child(5){animation-delay:.28s}.qa li:nth-child(6){animation-delay:.35s}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.qa a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:baseline;padding:16px 12px;margin-inline:-12px;border-radius:10px;text-decoration:none;color:inherit;transition:background .2s}
+.qa a:hover{background:var(--field)}
+.qa .q{font:400 clamp(19px,1.7vw,22px)/1.3 var(--serif);color:var(--ink)}
+.qa .ans{grid-column:1;display:flex;gap:10px;align-items:baseline;color:var(--green);font-weight:600;font-size:16px}
+.qa .ans::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;background:var(--gold);transform:translateY(-1px)}
+.qa .go{grid-column:2;grid-row:1/3;align-self:center;font-size:14px;color:var(--ink-2);white-space:nowrap}
+
+/* cases */
+.work{border-top:1px solid var(--line);padding-block:clamp(56px,8vw,104px)}
+.sec-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px clamp(40px,6vw,88px);align-items:end;margin-bottom:clamp(24px,4vw,48px)}
+.sec-head h2{font-size:clamp(32px,3.8vw,46px)}
+.sec-head p{color:var(--ink-2);max-width:56ch}
+.case{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px clamp(40px,6vw,88px);padding-block:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.case h3{font-size:clamp(26px,2.6vw,34px)}
+.case .src{margin-top:10px;color:var(--ink-2);font-size:16px}
+.case dl{margin:26px 0 0}
+.case dt{font-weight:600;font-size:15px;color:var(--green)}
+.case dd{margin:4px 0 20px;max-width:60ch}
+.case .tools{margin-top:22px;font-size:15px;color:var(--ink-2)}
+.case .links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:14px;font-weight:600}
+.chart{align-self:start;position:sticky;top:24px;background:var(--field);border-radius:16px;padding:clamp(20px,2.6vw,32px)}
+.chart h4{margin:0 0 18px;font:600 16px var(--sans);color:var(--ink)}
+.chart .note{margin-top:18px;font-size:15px;color:var(--ink-2)}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4em;gap:14px;align-items:center;padding:7px 0;font-size:15px}
+.bar .t{height:14px;border-radius:7px;background:#dfe8e2;overflow:hidden}
+.bar .t i{display:block;height:100%;border-radius:7px;background:var(--green-soft)}
+.bar .t i.k{background:var(--gold)}
+.bar em{font-style:normal;font-weight:600;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar.k b{font-weight:600}
+.range{position:relative;height:56px;margin-top:4px}
+.range .axis{position:absolute;left:0;right:0;top:22px;height:12px;border-radius:6px;background:#dfe8e2}
+.range .span{position:absolute;top:22px;height:12px;border-radius:6px;background:var(--green-soft)}
+.range .dot{position:absolute;top:16px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--gold);border:3px solid var(--field)}
+.range .lbl{position:absolute;top:40px;font-size:14px;color:var(--ink-2);transform:translateX(-50%);white-space:nowrap}
+.spark{position:relative;height:150px}
 .spark svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;font-weight:600}
-.flow span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
-.flow b{color:var(--warm)}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--ink-2);margin-top:8px}
+
 /* skills, education */
-.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,72px)}
-.skills{display:grid;gap:22px;margin-top:28px}
-.skills h3{font-size:15px;color:var(--mute);font-weight:600;letter-spacing:0;margin-bottom:10px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 14px;font-weight:500;font-size:15px}
-.chips.core span{background:var(--tint);border-color:transparent;color:var(--blue-ink);font-weight:700}
-.edu{margin-top:28px;display:grid;gap:14px}
-.edu div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline}
-.edu b{font-size:18px}
-.edu small{color:var(--mute);font-size:15px;white-space:nowrap}
-.edu span{color:var(--mute);grid-column:1/-1}
-.how{margin-top:28px;display:grid;gap:12px}
-.how p{padding-left:16px;border-left:3px solid var(--warm)}
+.about{border-top:1px solid var(--line);padding-block:clamp(56px,8vw,104px)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(28px,4vw,56px);margin-top:clamp(24px,3vw,36px)}
+.cols h3{font-size:22px;margin-bottom:12px}
+.cols ul{list-style:none;margin:0;padding:0}
+.cols li{padding:9px 0;border-bottom:1px solid var(--line)}
+.cols li span{color:var(--ink-2)}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px clamp(40px,6vw,88px);margin-top:clamp(48px,6vw,80px)}
+.edu div{padding:16px 0;border-bottom:1px solid var(--line)}
+.edu b{display:block;font:400 21px var(--serif)}
+.edu span{color:var(--ink-2)}
+.how p{padding:16px 0;border-bottom:1px solid var(--line)}
+.how p b{font-weight:600}
+.two h2,.cols-h{font-size:clamp(32px,3.8vw,46px)}
+
 /* contact */
-.contact{background:var(--blue);color:#fff}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px;align-items:center}
-.contact p{color:#dce4ff;margin-top:12px;max-width:52ch}
-.contact .btns{margin-top:0}
-footer{padding-block:24px;color:var(--mute);font-size:14px;text-align:center}
-@media(max-width:860px){.hero-grid,.card.wide,.split,.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:680px){.grid{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:7.5em minmax(0,1fr) 3.4em;font-size:14px}body{font-size:16px}}
+.contact{background:var(--field);padding-block:clamp(64px,9vw,120px)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px clamp(40px,6vw,88px);align-items:end}
+.contact h2{font-size:clamp(38px,5vw,64px)}
+.contact p{margin-top:18px;color:var(--ink-2);max-width:48ch}
+.contact .mail{display:inline-block;margin-top:20px;font:400 clamp(20px,2.2vw,26px) var(--serif);color:var(--ink)}
+.contact .ctas{margin-top:0;justify-content:flex-end}
+footer{padding-block:28px;font-size:14px;color:var(--ink-2)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+
+@media(max-width:900px){.chart{position:static}.contact .ctas{justify-content:flex-start}.hero,.sec-head,.case,.two,.contact .wrap{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}.contact .ctas{margin-top:8px}}
+@media(max-width:560px){body{font-size:16px}.nav nav a:not(.btn){display:none}.bar{grid-template-columns:7.4em minmax(0,1fr) 3.6em;gap:10px;font-size:14px}.qa .go{display:none}.qa a{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.qa li{animation:none}}
 </style>
 </head>
 <body>
-<section class="hero">
+<header class="wrap nav">
+  <a class="me" href="#">Ankush Khanra</a>
+  <nav aria-label="Sections"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="btn solid" id="navMail" href="#contact">Email me</a></nav>
+</header>
+
+<main>
+<section class="wrap hero">
+  <div>
+    <p class="hi">Hi, I’m Ankush.</p>
+    <h1>I start with the business question and finish with a clear answer.</h1>
+    <p class="lead">I’m a business, data and product analyst with an MBA in Business Analytics from IIBS Bangalore and a B.Tech in Computer Science. I work in SQL, Python, Power BI, BigQuery and Tableau, and I’ve done my best work so far in lending, credit risk and e-commerce.</p>
+    <div class="avail"><i aria-hidden="true"></i><p><b>Available to join immediately</b><span>Looking for Business Analyst, Data Analyst and Product Analyst roles, in any sector and any city.</span></p></div>
+    <div class="ctas" id="heroBtns"><a class="btn solid" href="#work">See my work</a></div>
+  </div>
+  <div class="qa">
+    <h2>Questions I’ve answered with data</h2>
+    <ol>
+      <li><a href="#mortgage"><span class="q">What drives a mortgage approval?</span><span class="ans">Debt-to-income, by a wide margin</span><span class="go">MBA thesis</span></a></li>
+      <li><a href="#ga4"><span class="q">Where do online shoppers drop out?</span><span class="ans">79.5% never add to cart</span><span class="go">GA4 data</span></a></li>
+      <li><a href="#abtest"><span class="q">Should we launch the new landing page?</span><span class="ans">No, it converted slightly worse</span><span class="go">A/B test</span></a></li>
+      <li><a href="#credit"><span class="q">Which borrowers are most likely to default?</span><span class="ans">66% in the lowest FICO band</span><span class="go">JPMorgan Chase</span></a></li>
+      <li><a href="#gas"><span class="q">Is this gas storage deal profitable?</span><span class="ans">Yes, about $19,900</span><span class="go">JPMorgan Chase</span></a></li>
+      <li><a href="#shopeasy"><span class="q">Where does an online store lose its customers?</span><span class="ans">Between the click and the purchase</span><span class="go">Case study</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="work" id="work">
   <div class="wrap">
-    <header><a class="logo" href="#"><span class="av" aria-hidden="true">A</span>Ankush</a><nav aria-label="Sections"><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
-    <div class="hero-grid">
+    <div class="sec-head"><h2>How I got those answers</h2><p>Real data, the method in plain words, and what I would tell a manager to do next. The code for each one is on GitHub.</p></div>
+
+    <article class="case" id="mortgage">
       <div>
-        <p class="hello">Hi, I’m Ankush.</p>
-        <h1>I turn messy data into decisions people can act on.</h1>
-        <p class="lead">I’m an analyst with an MBA in Business Analytics from IIBS Bangalore and a B.Tech in Computer Science. I work in SQL, Python and Power BI, plus BigQuery and Tableau. My favourite work so far is in lending and credit risk, from modelling 660,000+ real mortgage applications to building default-risk models in a JPMorgan Chase simulation, and I enjoy product questions too, like where online shoppers drop out or whether a new landing page is worth launching.</p>
-        <div class="pill"><i></i>Available to join immediately</div>
-        <p class="roles">Open to Business, Data and Product Analyst roles · any sector · any city</p>
-        <div class="btns" id="heroBtns"><a class="btn solid" href="#work">See my projects</a></div>
+        <h3>What drives a mortgage approval?</h3>
+        <p class="src">Mortgage loan approval analytics, my MBA thesis on Rocket Mortgage’s 2025 public HMDA data</p>
+        <dl>
+          <dt>What I did</dt><dd>Cleaned 663,472 applications down to 514,253 usable records, compared approval rates by product, income, debt-to-income and loan-to-value, ran t-tests and chi-square tests, and compared logistic regression with a random forest. I also ran a matched fair-lending check.</dd>
+          <dt>What I found</dt><dd>Debt-to-income is the strongest driver of approval, and loans above 100% loan-to-value were approved only 2.7% of the time.</dd>
+          <dt>What I recommended</dt><dd>An early eligibility check, so applicants can adjust before they apply.</dd>
+        </dl>
+        <p class="tools">Python, pandas, SciPy, scikit-learn, seaborn, Power BI</p>
+        <p class="links"><a href="https://github.com/Aarush20/Mortgage-Loan-Approval-Analytics-">Code on GitHub</a></p>
       </div>
-      <aside class="hl" aria-label="Highlights">
-        <h2>A few numbers from my work</h2>
-        <ul>
-          <li><b>663K</b><span>mortgage applications analysed for my MBA thesis</span></li>
-          <li><b>85.5%</b><span>accuracy predicting loan approvals</span></li>
-          <li><b>290K</b><span>users in an A/B test I designed and analysed</span></li>
-          <li><b>6</b><span>projects across lending, commodities, marketing and product</span></li>
-        </ul>
-      </aside>
-    </div>
+      <div class="chart">
+        <h4>What the model relies on most (share of importance)</h4>
+        <div class="bar k"><b>Debt-to-income</b><span class="t"><i class="k" style="width:100%"></i></span><em>39.5%</em></div>
+        <div class="bar"><span>Loan-to-value</span><span class="t"><i style="width:52.4%"></i></span><em>20.7%</em></div>
+        <div class="bar"><span>Income</span><span class="t"><i style="width:28.9%"></i></span><em>11.4%</em></div>
+        <p class="note">Random forest: 85.5% accuracy and AUC 0.785, ahead of logistic regression at 80.2%.</p>
+      </div>
+    </article>
+
+    <article class="case" id="ga4">
+      <div>
+        <h3>Where do online shoppers drop out?</h3>
+        <p class="src">GA4 product analytics on Google Merchandise Store data, Nov 2020 to Jan 2021</p>
+        <dl>
+          <dt>What I did</dt><dd>Pulled public-holiday data from a REST API with Python, loaded it into BigQuery, and wrote SQL on 4.3 million GA4 events from 270,000 users: a purchase funnel, weekly retention cohorts, value by channel and a holiday comparison. Then I built a Tableau dashboard.</dd>
+          <dt>What I found</dt><dd>The funnel leaks at the top, not at payment: 79.5% of product viewers never add to cart, while 80% of shoppers who enter payment details buy. Referral users are worth 1.4 times the average, and Cyber Monday doubled conversion against its own week.</dd>
+          <dt>What I recommended</dt><dd>Fix product pages and the cart first, grow referral partnerships, and focus promotions on the Cyber Monday window.</dd>
+        </dl>
+        <p class="tools">Python, REST API, BigQuery SQL, Tableau</p>
+        <p class="links"><a href="https://github.com/Aarush20/ga4-product-analytics">Code on GitHub</a><a href="https://public.tableau.com/app/profile/ankush.khanra/viz/GA4ProductAnalytics/Dashboard1">Tableau dashboard</a></p>
+      </div>
+      <div class="chart">
+        <h4>Share of 61,252 product viewers reaching each step</h4>
+        <div class="bar"><span>View item</span><span class="t"><i style="width:100%"></i></span><em>100%</em></div>
+        <div class="bar k"><b>Add to cart</b><span class="t"><i class="k" style="width:20.5%"></i></span><em>20.5%</em></div>
+        <div class="bar"><span>Begin checkout</span><span class="t"><i style="width:9.2%"></i></span><em>9.2%</em></div>
+        <div class="bar"><span>Add payment info</span><span class="t"><i style="width:6%"></i></span><em>6.0%</em></div>
+        <div class="bar"><span>Purchase</span><span class="t"><i style="width:4.8%"></i></span><em>4.8%</em></div>
+        <p class="note">Desktop, mobile and tablet stay within 2 points of each other at every step, so a mobile redesign is not the fix.</p>
+      </div>
+    </article>
+
+    <article class="case" id="abtest">
+      <div>
+        <h3>Should we launch the new landing page?</h3>
+        <p class="src">A/B test on a public e-commerce dataset of 294,000 rows</p>
+        <dl>
+          <dt>What I did</dt><dd>Set the success metric, significance level, power and the minimum lift worth launching before looking at results. Cleaned mismatched and duplicate rows to 290,584 users, checked the 50/50 split held, then ran a two-proportion z-test with confidence intervals.</dd>
+          <dt>What I found</dt><dd>The new page converted slightly worse (p = 0.19), and the confidence interval rules out the 3% lift it needed to pay for itself.</dd>
+          <dt>What I recommended</dt><dd>Keep the old page and test a bolder change instead of extending this test.</dd>
+        </dl>
+        <p class="tools">Python, pandas, SciPy, statsmodels, Matplotlib</p>
+        <p class="links"><a href="https://github.com/Aarush20/A-B_Testing_project">Code on GitHub</a></p>
+      </div>
+      <div class="chart">
+        <h4>Conversion rate by page</h4>
+        <div class="bar"><span>Old page</span><span class="t"><i style="width:100%"></i></span><em>12.04%</em></div>
+        <div class="bar k"><b>New page</b><span class="t"><i class="k" style="width:98.7%"></i></span><em>11.88%</em></div>
+        <p class="note">Difference of −0.16 points. 95% confidence interval: −0.39 to +0.08 points, well short of the +0.36 points needed.</p>
+      </div>
+    </article>
+
+    <article class="case" id="credit">
+      <div>
+        <h3>Which borrowers are most likely to default?</h3>
+        <p class="src">Credit risk modelling in the JPMorgan Chase quantitative research virtual experience (Forage)</p>
+        <dl>
+          <dt>What I did</dt><dd>On 10,000 borrowers with an 18.5% default rate, I compared four models, turned the best one into an expected-loss calculation for any loan, and used dynamic programming to group FICO scores into five rating bands.</dd>
+          <dt>What I found</dt><dd>About $1.42M of expected loss across the test set, and a rating scale where the default rate falls from 66% in the riskiest band to under 5% in the safest.</dd>
+        </dl>
+        <p class="tools">Python, pandas, SciPy, scikit-learn</p>
+        <p class="links"><a href="https://github.com/Aarush20/Credit_Risk_analysis_Project">Code on GitHub</a></p>
+      </div>
+      <div class="chart">
+        <h4>Default rate by FICO rating band</h4>
+        <div class="bar k"><b>408 to 520</b><span class="t"><i class="k" style="width:100%"></i></span><em>66.1%</em></div>
+        <div class="bar"><span>521 to 580</span><span class="t"><i style="width:57.6%"></i></span><em>38.1%</em></div>
+        <div class="bar"><span>581 to 640</span><span class="t"><i style="width:30.9%"></i></span><em>20.4%</em></div>
+        <div class="bar"><span>641 to 696</span><span class="t"><i style="width:15.9%"></i></span><em>10.5%</em></div>
+        <div class="bar"><span>697 to 850</span><span class="t"><i style="width:7%"></i></span><em>4.6%</em></div>
+        <p class="note">Cut points chosen to maximise the log-likelihood of defaults within each band.</p>
+      </div>
+    </article>
+
+    <article class="case" id="gas">
+      <div>
+        <h3>Is this gas storage deal profitable?</h3>
+        <p class="src">Natural gas pricing in the JPMorgan Chase quantitative research virtual experience (Forage)</p>
+        <dl>
+          <dt>What I did</dt><dd>Modelled four years of monthly prices as a trend of about +$0.47 a year plus a monthly seasonal swing, extended it a year ahead, and built a pricer that values a storage contract from injection and withdrawal dates, volumes, storage fees and transport costs.</dd>
+          <dt>What I found</dt><dd>January runs about $0.66 above trend and June about $0.60 below, which favours buying in summer and selling in winter. The sample contract is worth about $19,900 after costs.</dd>
+        </dl>
+        <p class="tools">Python, pandas, SciPy, scikit-learn</p>
+        <p class="links"><a href="https://github.com/Aarush20/Oil_Commodity_Pricing_Project">Code on GitHub</a></p>
+      </div>
+      <div class="chart">
+        <h4>Monthly natural gas price ($ per MMBtu)</h4>
+        <div class="spark"><svg id="spark" role="img" aria-label="Monthly gas price from $10.10 in October 2020 to $11.80 in September 2024, peaking every winter"></svg></div>
+        <div class="ends"><span>Oct 2020, $10.10</span><span>Sep 2024, $11.80</span></div>
+        <p class="note">Winter peaks are marked. Prices ranged from $9.84 to $12.80 across the 48 months.</p>
+      </div>
+    </article>
+
+    <article class="case" id="shopeasy">
+      <div>
+        <h3>Where does an online store lose its customers?</h3>
+        <p class="src">Shop Easy marketing analytics, an end-to-end case study</p>
+        <dl>
+          <dt>What I did</dt><dd>Cleaned five SQL Server tables (de-duplicating with ROW_NUMBER()), scored 1,363 customer reviews for sentiment with NLTK VADER in Python, wrote a BRD with a traceability matrix, and built a four-page Power BI report on the funnel, engagement and sentiment.</dd>
+          <dt>What I found</dt><dd>Most visitors were lost between click and purchase, monthly views fell from about 1.25M to 0.73M, and about 31% of reviews were negative or mixed, mostly about products breaking early.</dd>
+        </dl>
+        <p class="tools">SQL Server, Python, NLTK, Power BI, Excel</p>
+        <p class="links"><a href="https://github.com/Aarush20/Marketing_analysis_Project">Code on GitHub</a></p>
+      </div>
+      <div class="chart">
+        <h4>Conversion rate across products</h4>
+        <div class="range" role="img" aria-label="Conversion ranged from 5.6% to 15.5% by product, 9.6% overall">
+          <span class="axis"></span><span class="span" style="left:28%;width:49.5%"></span><span class="dot" style="left:48%"></span>
+          <span class="lbl" style="left:28%">5.6%</span><span class="lbl" style="left:48%"><b>9.6% overall</b></span><span class="lbl" style="left:77.5%">15.5%</span>
+        </div>
+        <h4 style="margin-top:28px">Monthly views, start to end of the period</h4>
+        <div class="bar"><span>First month</span><span class="t"><i style="width:100%"></i></span><em>1.25M</em></div>
+        <div class="bar k"><b>Last month</b><span class="t"><i class="k" style="width:58.4%"></i></span><em>0.73M</em></div>
+        <p class="note">Data for a fictional retailer, prepared for the case study.</p>
+      </div>
+    </article>
   </div>
 </section>
 
-<section id="work">
+<section class="about" id="skills">
   <div class="wrap">
-    <h2>Projects I’m proud of</h2>
-    <p class="sub">Each one starts with a business question. Here’s what I asked, what I did and what I found.</p>
-    <div class="grid">
-
-      <article class="card wide">
-        <div>
-          <span class="tag">MBA thesis · Lending</span>
-          <h3>Mortgage loan approval analytics</h3>
-          <p class="q">What actually drives a lender’s approve-or-deny decision?</p>
-          <p>I cleaned and analysed all 663,472 mortgage applications Rocket Mortgage filed in 2025 (public HMDA data), tested which factors really matter, compared two models and added a fair-lending check.</p>
-          <p class="found">Debt-to-income is the strongest driver of approval, and loans above 100% loan-to-value were approved only 2.7% of the time.</p>
-          <div class="tools"><span>Python</span><span>pandas</span><span>SciPy</span><span>scikit-learn</span><span>seaborn</span><span>Power BI</span></div>
-          <a class="more" href="https://github.com/Aarush20/Mortgage-Loan-Approval-Analytics-">View the code on GitHub →</a>
-        </div>
-        <div class="viz">
-          <h4>Model accuracy</h4>
-          <div class="bar"><span>Logistic regression</span><span><i style="width:80.2%"></i></span><em>80.2%</em></div>
-          <div class="bar"><span>Random forest</span><span><i style="width:85.5%"></i></span><em>85.5%</em></div>
-          <h4 style="margin-top:20px">What drives approval (share of importance)</h4>
-          <div class="bar"><span>Debt-to-income</span><span><i class="w" style="width:100%"></i></span><em>39.5%</em></div>
-          <div class="bar"><span>Loan-to-value</span><span><i class="w" style="width:52.4%"></i></span><em>20.7%</em></div>
-          <div class="bar"><span>Income</span><span><i class="w" style="width:28.9%"></i></span><em>11.4%</em></div>
-        </div>
-      </article>
-
-      <article class="card wide">
-        <div>
-          <span class="tag">Product analytics · E-commerce</span>
-          <h3>GA4 product analytics: funnel, retention and channels</h3>
-          <p class="q">Where do online shoppers drop out, who comes back, and which channels bring the most valuable users?</p>
-          <p>I pulled public-holiday data from a REST API with Python, loaded it into BigQuery, and wrote SQL on 4.3M GA4 events from Google’s Merchandise Store (270K users, Nov 2020 to Jan 2021): a purchase funnel, weekly retention cohorts, value by channel and a holiday comparison. Then I built a Tableau dashboard.</p>
-          <p class="found">79.5% of product viewers never add to cart, yet 80% of shoppers who enter payment details buy. Referral users are worth 1.4× the average, and Cyber Monday doubled conversion against its own week.</p>
-          <div class="tools"><span>Python</span><span>REST API</span><span>BigQuery SQL</span><span>Tableau</span></div>
-          <div style="display:flex;flex-wrap:wrap;gap:8px 22px"><a class="more" href="https://github.com/Aarush20/ga4-product-analytics">View the code on GitHub →</a><a class="more" href="https://public.tableau.com/app/profile/ankush.khanra/viz/GA4ProductAnalytics/Dashboard1">Open the Tableau dashboard →</a></div>
-        </div>
-        <div class="viz">
-          <h4>Purchase funnel (% of product viewers)</h4>
-          <div class="bar"><span>View item</span><span><i style="width:100%"></i></span><em>100%</em></div>
-          <div class="bar"><span>Add to cart</span><span><i style="width:20.5%"></i></span><em>20.5%</em></div>
-          <div class="bar"><span>Begin checkout</span><span><i style="width:9.2%"></i></span><em>9.2%</em></div>
-          <div class="bar"><span>Add payment info</span><span><i style="width:6%"></i></span><em>6.0%</em></div>
-          <div class="bar"><span>Purchase</span><span><i style="width:4.8%"></i></span><em>4.8%</em></div>
-          <h4 style="margin-top:20px">Revenue per user by channel</h4>
-          <div class="bar"><span>Referral</span><span><i class="w" style="width:100%"></i></span><em>$1.87</em></div>
-          <div class="bar"><span>Direct</span><span><i class="w" style="width:64.7%"></i></span><em>$1.21</em></div>
-          <div class="bar"><span>Organic</span><span><i class="w" style="width:54%"></i></span><em>$1.01</em></div>
-          <div class="bar"><span>Paid search</span><span><i class="w" style="width:42.2%"></i></span><em>$0.79</em></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <span class="tag">Product analytics · A/B test</span>
-        <h3>New vs old landing page</h3>
-        <p class="q">Should an e-commerce company launch its new landing page?</p>
-        <div class="viz">
-          <h4>Conversion rate, 290,584 users</h4>
-          <div class="bar"><span>Old page</span><span><i style="width:96.3%"></i></span><em>12.04%</em></div>
-          <div class="bar"><span>New page</span><span><i class="w" style="width:95%"></i></span><em>11.88%</em></div>
-        </div>
-        <p>I set the success metric, power and minimum lift before looking at results, cleaned mismatched and duplicate rows, checked the 50/50 split, then ran a two-proportion z-test with confidence intervals.</p>
-        <p class="found">Don’t launch. The new page converted slightly worse (p = 0.19), and the confidence interval rules out the 3% lift needed to pay for it.</p>
-        <div class="tools"><span>Python</span><span>pandas</span><span>SciPy</span><span>statsmodels</span><span>Matplotlib</span></div>
-        <a class="more" href="https://github.com/Aarush20/A-B_Testing_project">View the code on GitHub →</a>
-      </article>
-
-      <article class="card">
-        <span class="tag">JPMorgan Chase virtual experience</span>
-        <h3>Credit risk: probability of default</h3>
-        <p class="q">How likely is a borrower to default, and how much could the bank lose?</p>
-        <div class="viz">
-          <h4>Default rate by FICO rating band</h4>
-          <div class="bar"><span>Band 1 (408–520)</span><span><i class="w" style="width:100%"></i></span><em>66.1%</em></div>
-          <div class="bar"><span>Band 2 (521–580)</span><span><i class="w" style="width:57.6%"></i></span><em>38.1%</em></div>
-          <div class="bar"><span>Band 3 (581–640)</span><span><i class="w" style="width:30.9%"></i></span><em>20.4%</em></div>
-          <div class="bar"><span>Band 4 (641–696)</span><span><i class="w" style="width:15.9%"></i></span><em>10.5%</em></div>
-          <div class="bar"><span>Band 5 (697–850)</span><span><i class="w" style="width:7%"></i></span><em>4.6%</em></div>
-        </div>
-        <p>On 10,000 borrowers (18.5% defaulted), I compared four models, turned the best into an expected-loss calculation, and used dynamic programming to cut FICO scores into five rating bands.</p>
-        <p class="found">About $1.42M expected loss across the test set, and a rating scale where default risk falls from 66% to under 5%.</p>
-        <div class="tools"><span>Python</span><span>pandas</span><span>SciPy</span><span>scikit-learn</span></div>
-        <a class="more" href="https://github.com/Aarush20/Credit_Risk_analysis_Project">View the code on GitHub →</a>
-      </article>
-
-      <article class="card">
-        <span class="tag">JPMorgan Chase virtual experience</span>
-        <h3>Natural gas pricing and storage contract</h3>
-        <p class="q">What is gas worth on any date, and is a storage deal profitable?</p>
-        <div class="viz">
-          <h4>Monthly gas price, Oct 2020 to Sep 2024 ($/MMBtu)</h4>
-          <div class="spark"><svg id="spark" role="img" aria-label="Gas price rising from 10.1 to 11.8 with winter peaks"></svg></div>
-          <div class="legend"><span><b>10.1</b> Oct 2020</span><span>winter peaks each year</span><span><b>11.8</b> Sep 2024</span></div>
-        </div>
-        <p>I modelled the price as a trend (about +$0.47 a year) plus a monthly seasonal swing, extended it a year ahead, and built a pricer for storage contracts.</p>
-        <p class="found">Buy in summer, sell in winter: a sample contract is worth about $19,900 after storage and transport costs.</p>
-        <div class="tools"><span>Python</span><span>pandas</span><span>SciPy</span><span>scikit-learn</span></div>
-        <a class="more" href="https://github.com/Aarush20/Oil_Commodity_Pricing_Project">View the code on GitHub →</a>
-      </article>
-
-      <article class="card">
-        <span class="tag">Case study · Marketing</span>
-        <h3>Shop Easy marketing analytics</h3>
-        <p class="q">Where do visitors drop off, and what do customers complain about?</p>
-        <div class="viz">
-          <h4>Key numbers</h4>
-          <div class="bar"><span>Overall conversion</span><span><i style="width:9.6%"></i></span><em>9.6%</em></div>
-          <div class="bar"><span>Monthly views kept</span><span><i style="width:58.4%"></i></span><em>58%</em></div>
-          <div class="bar"><span>Negative or mixed reviews</span><span><i class="w" style="width:31%"></i></span><em>31%</em></div>
-        </div>
-        <p>I cleaned five tables in SQL Server, scored 1,363 reviews for sentiment with NLTK VADER in Python, and built a four-page Power BI report on the funnel, engagement and sentiment.</p>
-        <p class="found">Most visitors were lost between click and purchase, monthly views fell from 1.25M to 0.73M, and complaints centred on products breaking early.</p>
-        <div class="tools"><span>SQL Server</span><span>Python</span><span>NLTK</span><span>Power BI</span><span>Excel</span></div>
-        <a class="more" href="https://github.com/Aarush20/Marketing_analysis_Project">View the code on GitHub →</a>
-      </article>
-
+    <h2 class="cols-h">What I work with</h2>
+    <div class="cols">
+      <div><h3>Data and code</h3><ul><li>SQL <span>in SQL Server and BigQuery: joins, CTEs, window functions</span></li><li>Python <span>with pandas, NumPy, SciPy, scikit-learn and statsmodels</span></li><li>REST APIs <span>for pulling outside data</span></li></ul></div>
+      <div><h3>Reporting</h3><ul><li>Power BI <span>with DAX and data modelling</span></li><li>Tableau</li><li>Excel</li><li>Matplotlib and seaborn</li></ul></div>
+      <div><h3>Methods</h3><ul><li>A/B testing and hypothesis tests</li><li>Funnel and cohort analysis</li><li>Classification and forecasting</li><li>Credit risk</li><li>Requirements, BRDs and traceability</li></ul></div>
     </div>
-  </div>
-</section>
-
-<section id="skills" style="padding-top:0">
-  <div class="wrap split">
-    <div>
-      <h2>What I work with</h2>
-      <div class="skills">
-        <div><h3>Everyday tools</h3><div class="chips core"><span>SQL</span><span>Python</span><span>Power BI</span></div></div>
-        <div><h3>Libraries</h3><div class="chips"><span>BigQuery</span><span>Tableau</span><span>pandas</span><span>NumPy</span><span>SciPy</span><span>scikit-learn</span><span>statsmodels</span><span>seaborn</span><span>Matplotlib</span><span>NLTK</span></div></div>
-        <div><h3>Methods</h3><div class="chips"><span>Data cleaning</span><span>EDA</span><span>Hypothesis testing</span><span>A/B testing</span><span>Funnel and cohort analysis</span><span>Classification</span><span>Forecasting</span><span>Credit risk</span><span>Dashboard design</span></div></div>
-      </div>
-    </div>
-    <div>
-      <h2>Education</h2>
-      <div class="edu">
-        <div><b>MBA, Business Analytics</b><small>2024–2026</small><span>IIBS Bangalore</span></div>
-        <div><b>B.Tech, Computer Science</b><small>2019–2023</small><span>UEM Kolkata</span></div>
+    <div class="two">
+      <div>
+        <h2>Education</h2>
+        <div class="edu"><div><b>MBA, Business Analytics</b><span>IIBS Bangalore, 2024 to 2026</span></div><div><b>B.Tech, Computer Science</b><span>UEM Kolkata, 2019 to 2023</span></div></div>
       </div>
       <div class="how">
-        <p><b>Question before query.</b> I pin down the decision first, then open the data.</p>
-        <p><b>Honest about limits.</b> I say what the data can’t tell you, not just what it can.</p>
+        <h2>How I work</h2>
+        <p><b>Question before query.</b> I pin down the decision the analysis has to support before I open the data.</p>
+        <p><b>Check the data first.</b> Nulls, duplicates, mismatched rows and split checks come before any chart.</p>
+        <p><b>Say what it can’t tell you.</b> Every project lists its limits next to its findings.</p>
       </div>
     </div>
   </div>
@@ -276,24 +311,37 @@ footer{padding-block:24px;color:var(--mute);font-size:14px;text-align:center}
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <div><h2>Hiring an analyst? Let’s talk.</h2><p>I can join immediately and I’m happy to relocate. I’d love to hear about the role.</p></div>
-    <div class="btns" id="contactBtns"></div>
+    <div>
+      <h2>Have a question your team wants answered? Let’s talk.</h2>
+      <p>I can join immediately and I’m happy to relocate. I’d love to hear about the role.</p>
+      <a class="mail" id="mailText" href="#"></a>
+    </div>
+    <div class="ctas" id="contactBtns"></div>
   </div>
 </section>
-<footer>© 2026 Ankush</footer>
+</main>
+
+<footer><div class="wrap"><span>Ankush Khanra, 2026</span><span>Hosted on GitHub Pages</span></div></footer>
 
 <script>
 {
 const CONTACT={email:"ankushkhanra2000@gmail.com",linkedin:"https://www.linkedin.com/in/ankush-khanra-a78306222/",github:"https://github.com/Aarush20"};
-const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const L=[["Email me",CONTACT.email&&"mailto:"+CONTACT.email],["LinkedIn",CONTACT.linkedin],["GitHub",CONTACT.github]].filter(l=>l[1]);
-document.getElementById("heroBtns").insertAdjacentHTML("beforeend",L.map(([n,h])=>'<a class="btn" href="'+esc(h)+'">'+n+'</a>').join(""));
-document.getElementById("contactBtns").innerHTML=L.map(([n,h],i)=>'<a class="btn'+(i?"":" solid")+'" href="'+esc(h)+'">'+n+'</a>').join("")+(CONTACT.email?'<p style="width:100%;margin:4px 0 0">'+esc(CONTACT.email)+'</p>':'');
+const $=id=>document.getElementById(id);
+const mail="mailto:"+CONTACT.email;
+$("navMail").href=mail;
+$("mailText").href=mail;$("mailText").textContent=CONTACT.email;
+const link=(t,h,c)=>{const a=document.createElement("a");a.className="btn"+(c?" solid":"");a.href=h;a.textContent=t;return a};
+$("heroBtns").append(link("LinkedIn",CONTACT.linkedin),link("GitHub",CONTACT.github));
+$("contactBtns").append(link("Email me",mail,1),link("LinkedIn",CONTACT.linkedin),link("GitHub",CONTACT.github));
+
 const G=[10.1,10.3,11.0,10.9,10.9,10.9,10.4,9.84,10.0,10.1,10.3,10.2,10.1,11.2,11.4,11.5,11.8,11.5,10.7,10.7,10.4,10.5,10.4,10.8,11.0,11.6,11.6,12.1,11.7,12.0,11.5,11.2,10.9,11.4,11.1,11.5,11.8,12.2,12.8,12.6,12.4,12.7,12.1,11.4,11.5,11.6,11.5,11.8];
-const s=document.getElementById("spark");
-const draw=()=>{const W=s.clientWidth,H=s.clientHeight,mn=9.6,mx=13,x=i=>i/(G.length-1)*W,y=v=>H-(v-mn)/(mx-mn)*H;
- const pts=G.map((v,i)=>x(i).toFixed(1)+","+y(v).toFixed(1)).join(" ");
- s.innerHTML='<polygon points="0,'+H+' '+pts+' '+W+','+H+'" fill="var(--blue)" opacity=".12"/><polyline points="'+pts+'" fill="none" stroke="var(--blue-ink)" stroke-width="2.2" stroke-linejoin="round"/><circle cx="'+x(G.length-1)+'" cy="'+y(G[G.length-1])+'" r="4" fill="var(--warm)"/>'};
+const peaks=[2,16,27,38]; /* highest month of each winter */
+const s=$("spark");
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight,pad=8,mn=9.5,mx=13.1,x=i=>pad+i/(G.length-1)*(W-2*pad),y=v=>H-pad-(v-mn)/(mx-mn)*(H-2*pad);
+  const pts=G.map((v,i)=>x(i).toFixed(1)+","+y(v).toFixed(1)).join(" ");
+  s.innerHTML='<polygon points="'+x(0)+','+(H-pad)+' '+pts+' '+x(G.length-1)+','+(H-pad)+'" fill="#9cc3b1" opacity=".35"/>'+
+   '<polyline points="'+pts+'" fill="none" stroke="#1f6b52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>'+
+   peaks.map(i=>'<circle cx="'+x(i)+'" cy="'+y(G[i])+'" r="5" fill="#e9a31b" stroke="#eef3ef" stroke-width="2"/>').join("")};
 const ro=new ResizeObserver(draw);ro.observe(s);
 }
 </script>
